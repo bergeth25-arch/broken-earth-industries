@@ -6,21 +6,51 @@
 
 I love this game and the people who keep it going. It would mean a lot if you subscribed on Steam and left a comment. Tell me what worked, what drove you up the wall and what you want me to build next.
 
-## On the Workshop
+## [Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234)
 
-- **[Last Train at Koi Gate](https://steamcommunity.com/sharedfiles/filedetails/?id=3861804364)** — a market district for Neutralize Field Commander. See the Steam page for required DLC and all four dependencies.
-- **[Warden Forge](https://steamcommunity.com/sharedfiles/filedetails/?id=3861785535)** — three battle-worn Warden suits for both body types. Cosmetics only.
+The Elders told the people of this little town that at noon the sun would go out.
 
-![The neon koi above the boulevard in a Koi Gate test mission](koi1.jpg)
+They kept their promise.
 
-## Armory
+[![A yellow movement line crosses the burned star in a development build of Noon Went Black](crossing.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234)
 
-The public weapon builds are designed for individual Engineering purchases. Both pistol packs use the [WOTC Community Highlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495). The gallery uses offline renders. Live campaign behavior still needs verification.
+**Only Neutralize Field Commander is supported on this map.** Keep a save before launch. Other guerrilla ops can select the town without a matching objective. The standalone beta hasn’t been played through. [Check the requirements and known issues](https://bergeth25-arch.github.io/broken-earth-industries/#noon) before deploying.
 
-- **[Raptor field refits](https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019)** — Kestrel, Vulture, North 41. 75 Supplies per item.
-- **[Darklance, Rebuilt](https://steamcommunity.com/sharedfiles/filedetails/?id=3861831126)** — Darklance, Rebuilt. 125 Supplies per item.
-- **[Raptor EX](https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199)** — Sable, Frost, Merlin. 35 Supplies per item.
-- **[Wraith EX](https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549)** — Veil, Osprey. 35 Supplies per item.
+## 14 public betas
+
+[Steam Workshop](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Studio gallery](https://bergeth25-arch.github.io/broken-earth-industries/#mods) · [Join the discussion](https://www.reddit.com/r/xcom2mods/comments/1ys39ad/wotc_ive_spent_months_building_my_own_corner_of/)
+
+Each title opens Steam. The notes link opens the full description, requirements, credits and testing status in the gallery.
+
+
+### Maps
+
+- **[Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#noon) — I burned a star into Main Street. XCOM drew a yellow line straight through it.
+- **[Leviathan](https://steamcommunity.com/sharedfiles/filedetails/?id=3861888535)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#leviathan) — The shipbreakers cut a hole in the side of the K74. I left it there for you.
+- **[They Ate the Angel](https://steamcommunity.com/sharedfiles/filedetails/?id=3861856810)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#angel) — The night market is open. So is the clinic. There’s a reason the wreck has its own fence.
+- **[Last Train at Koi Gate](https://steamcommunity.com/sharedfiles/filedetails/?id=3861804364)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#koi) — Go straight until you see the enormous neon fish. The station is just beyond it.
+
+### Weapons
+
+- **[Red Vesper](https://steamcommunity.com/sharedfiles/filedetails/?id=3861875137)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#vesper) — Nine rounds, explosive ammunition and a two-round answer to that last point of enemy health.
+- **[Winkler Combat Axes](https://steamcommunity.com/sharedfiles/filedetails/?id=3861866764)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#winkler) — One axe goes end over end. The other stays with you. That’s why I made a pair.
+- **[Mjolnir & Stormbreaker](https://steamcommunity.com/sharedfiles/filedetails/?id=3861849279)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#throw) — Throw either weapon. Then have a quiet discussion about who’s going to go and get it.
+- **[Darklance, Rebuilt](https://steamcommunity.com/sharedfiles/filedetails/?id=3861831126)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#darklance) — The Hunter had a very nice rifle. I had some concerns about which end of it we were on.
+- **[Raptor Field Refits](https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#raptor) — Three sniper rifles. You can move and still take the shot. You’ll have to find another excuse.
+- **[Raptor EX](https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#raptor-ex) — Three loud pistols for the days you’d like to keep the psi amp and shoot somebody anyway.
+- **[Wraith EX](https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#wraith) — Veil and Osprey are quiet. You can still break concealment. I’d rather you heard that here.
+
+### Armor
+
+- **[Warden Forge](https://steamcommunity.com/sharedfiles/filedetails/?id=3861785535)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#warden-forge) — Three worn suits for soldiers whose armor ought to remember what happened to them.
+
+### Enemies
+
+- **[The Bellwarden](https://steamcommunity.com/sharedfiles/filedetails/?id=3861849114)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#bellwarden) — I gave an ADVENT Priest ruler reactions. Then I gave him a choir.
+
+### Abilities
+
+- **[Arctic Push](https://steamcommunity.com/sharedfiles/filedetails/?id=3861875018)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#arctic) — Six enemy turns frozen solid. A five-turn cooldown. I know what you’re thinking.
 
 ## What I can build and share
 
@@ -37,6 +67,6 @@ Tell me what you want your squad to face and which mods you use. A screenshot, s
 
 ## About the gallery
 
-Open `index.html` locally or visit the gallery above. The files here are the website and preview media. Get the playable builds from Steam. The five Koi Gate captures come from V3 test missions. Warden Forge and the weapon previews are offline renders. Credits, requirements and beta notes are on the individual Workshop listings.
+This repository holds the website and its public preview media. Get playable builds from Steam. The star and Koi Gate images are development captures. The gallery labels renders and promotional art separately. Check each release for its dependencies, credits and limitations.
 
 XCOM 2 is by Firaxis Games and 2K. Created with Blender and Adobe Substance tools, with AI assistance from Codex and Claude. Thanks to the modders whose work makes these projects possible.
