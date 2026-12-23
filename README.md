@@ -17,10 +17,10 @@ I love this game and the people who keep it going. It would mean a lot if you su
 
 The public weapon builds are designed for individual Engineering purchases. Both pistol packs use the [WOTC Community Highlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495). The gallery uses offline renders. Live campaign behavior still needs verification.
 
-- **Raptor field refits** — Kestrel, Vulture, North 41. 75 Supplies per item.
-- **Darklance, Rebuilt** — Darklance, Rebuilt. 125 Supplies per item.
-- **Raptor EX** — Sable, Frost, Merlin. 35 Supplies per item.
-- **Wraith EX** — Veil, Osprey. 35 Supplies per item.
+- **[Raptor field refits](https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019)** — Kestrel, Vulture, North 41. 75 Supplies per item.
+- **[Darklance, Rebuilt](https://steamcommunity.com/sharedfiles/filedetails/?id=3861831126)** — Darklance, Rebuilt. 125 Supplies per item.
+- **[Raptor EX](https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199)** — Sable, Frost, Merlin. 35 Supplies per item.
+- **[Wraith EX](https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549)** — Veil, Osprey. 35 Supplies per item.
 
 ## What I can build and share
 
