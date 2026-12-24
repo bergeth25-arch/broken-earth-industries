@@ -6,6 +6,22 @@
 
 I love this game and the people who keep it going. It would mean a lot if you subscribed on Steam and left a comment. Tell me what worked, what drove you up the wall and what you want me to build next.
 
+## Four maps, 571.6 MB total
+
+All four maps together now take up less space than Koi Gate did on its own. **We didn’t sacrifice a single pixel of texture detail.** I used lossless compression and let Leviathan’s 21 parcels share identical textures. Every texture kept its original resolution and all its mip levels.
+
+| Map | First release | Now |
+| --- | ---: | ---: |
+| [Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234) | 48.0 MB | **10.6 MB** |
+| [Leviathan](https://steamcommunity.com/sharedfiles/filedetails/?id=3861888535) | 1,035.4 MB | **140.6 MB** |
+| [They Ate the Angel](https://steamcommunity.com/sharedfiles/filedetails/?id=3861856810) | 275.0 MB | **155.4 MB** |
+| [Last Train at Koi Gate](https://steamcommunity.com/sharedfiles/filedetails/?id=3861804364) | 627.0 MB | **265.0 MB** |
+| **All four** | **1,985.5 MB** | **571.6 MB** |
+
+**71% smaller since release.** Installed sizes in decimal MB exclude required mods. Requirements haven’t changed.
+
+I checked the files headlessly. Every compressed package in Koi Gate, They Ate the Angel and Noon Went Black unpacked byte for byte to its original. On Leviathan, all 26,412 populated mip levels matched the original texture data. I haven’t played through these updates yet.
+
 ## [Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234)
 
 The Elders told the people of this little town that at noon the sun would go out.
