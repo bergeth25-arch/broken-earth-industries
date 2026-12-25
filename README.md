@@ -1,8 +1,8 @@
 # Broken Earth Industries
 
-**XCOM 2 · War of the Chosen** — an unofficial fan project by EDB_25.
+**XCOM 2 · War of the Chosen** — an unofficial fan project by War_Daddy.
 
-[Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [Instagram @edb_nyc](https://www.instagram.com/edb_nyc/)
+[Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [War_Daddy on Instagram](https://www.instagram.com/edb_nyc/)
 
 **Coming soon · DOWNPOUR** — [Watch the full map trailer](https://www.youtube.com/watch?v=vvI5YPFSwwI) · [Mission briefing](https://bergeth25-arch.github.io/broken-earth-industries/#downpour)
 
