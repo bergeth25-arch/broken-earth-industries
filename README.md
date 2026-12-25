@@ -71,6 +71,7 @@ Each title opens Steam. The notes link opens the full description, requirements,
 ### Abilities
 
 - **[Arctic Push](https://steamcommunity.com/sharedfiles/filedetails/?id=3861875018)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#arctic) — Six enemy turns frozen solid. A five-turn cooldown. I know what you’re thinking.
+  - [Gameplay video](https://youtu.be/SV3fVBnBoM8) · [Ground strike](arctic-ground-strike.jpg) · [Freeze aftermath](arctic-freeze-effect.jpg). Updated December 25, 2026 with actual gameplay captures. Standalone Warden add-on; ZZ_PsiDestroyer is not required.
 
 ## What I can build and share
 
