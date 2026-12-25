@@ -4,27 +4,34 @@
 
 [Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [War_Daddy on Instagram](https://www.instagram.com/edb_nyc/)
 
-**Coming soon · DOWNPOUR** — [Watch the full map trailer](https://www.youtube.com/watch?v=vvI5YPFSwwI) · [Mission briefing](https://bergeth25-arch.github.io/broken-earth-industries/#downpour)
+## [Downpour · Quartermaster is live on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308)
 
-The Skyranger is down outside the armory. Menace One-Five has gone quiet. Where would you make your first move? The trailer contains graphic injury and flashing lights.
+[![The Skyranger lies in the snow outside the neon-lit storefronts of Quartermaster](downpour-01.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308)
+
+Your squad is still inside the wreck. From the ramp you can see the armory sign. Which means somebody up there can see you, too.
+
+Downpour adds one snowy mountain district for **Neutralize Field Commander**. You’ll need War of the Chosen and the [Community Highlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495). I tested with the Tactical Legacy Pack installed. Thank you for giving the beta a try. Where did you send your first soldier, and what would you change for the next release?
+
+[Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308) · [In-game gallery](https://bergeth25-arch.github.io/broken-earth-industries/#downpour) · [Requirements and known issues](https://bergeth25-arch.github.io/broken-earth-industries/#quartermaster) · [Watch the trailer](https://www.youtube.com/watch?v=vvI5YPFSwwI)
 
 I love this game and the people who keep it going. It would mean a lot if you subscribed on Steam and left a comment. Tell me what worked, what drove you up the wall and what you want me to build next.
 
-## Four maps, 571.6 MB total
+## Five maps, 843.8 MB total
 
-All four maps together now take up less space than Koi Gate did on its own. **We didn’t sacrifice a single pixel of texture detail.** I used lossless compression and let Leviathan’s 21 parcels share identical textures. Every texture kept its original resolution and all its mip levels.
+Downpour’s map files compressed from 588.4 MB to 271.3 MB before launch. The standalone package includes another 0.9 MB of scripts and configuration. **We didn’t sacrifice a single pixel of texture detail.** I used lossless compression and let Leviathan’s 21 parcels share identical textures. Every texture kept its original resolution and all its mip levels.
 
 | Map | First release | Now |
 | --- | ---: | ---: |
+| [Downpour](https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308) | 272.2 MB | **272.2 MB** |
 | [Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234) | 48.0 MB | **10.6 MB** |
 | [Leviathan](https://steamcommunity.com/sharedfiles/filedetails/?id=3861888535) | 1,035.4 MB | **140.6 MB** |
 | [They Ate the Angel](https://steamcommunity.com/sharedfiles/filedetails/?id=3861856810) | 275.0 MB | **155.4 MB** |
 | [Last Train at Koi Gate](https://steamcommunity.com/sharedfiles/filedetails/?id=3861804364) | 627.0 MB | **265.0 MB** |
-| **All four** | **1,985.5 MB** | **571.6 MB** |
+| **All five** | **2,257.7 MB** | **843.8 MB** |
 
-**71% smaller since release.** Installed sizes in decimal MB exclude required mods. Requirements haven’t changed.
+**63% smaller across the five releases.** Installed sizes in decimal MB exclude required mods. Requirements haven’t changed.
 
-I checked the files headlessly. Every compressed package in Koi Gate, They Ate the Angel and Noon Went Black unpacked byte for byte to its original. On Leviathan, all 26,412 populated mip levels matched the original texture data. I haven’t played through these updates yet.
+I checked the files headlessly. Every compressed package in Downpour, Koi Gate, They Ate the Angel and Noon Went Black unpacked byte for byte to its original. On Leviathan, all 26,412 populated mip levels matched the original texture data. I haven’t played through these updates yet.
 
 ## [Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234)
 
@@ -36,7 +43,7 @@ They kept their promise.
 
 **Only Neutralize Field Commander is supported on this map.** Keep a save before launch. Other guerrilla ops can select the town without a matching objective. The standalone beta hasn’t been played through. [Check the requirements and known issues](https://bergeth25-arch.github.io/broken-earth-industries/#noon) before deploying.
 
-## 14 public betas
+## 15 public betas
 
 [Steam Workshop](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Studio gallery](https://bergeth25-arch.github.io/broken-earth-industries/#mods) · [Join the discussion](https://www.reddit.com/r/xcom2mods/comments/1ys39ad/wotc_ive_spent_months_building_my_own_corner_of/)
 
@@ -45,6 +52,7 @@ Each title opens Steam. The notes link opens the full description, requirements,
 
 ### Maps
 
+- **[Downpour](https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#quartermaster) — Your squad starts in a wrecked Skyranger across the street from the armory.
 - **[Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#noon) — I burned a star into Main Street. XCOM drew a yellow line straight through it.
 - **[Leviathan](https://steamcommunity.com/sharedfiles/filedetails/?id=3861888535)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#leviathan) — The shipbreakers cut a hole in the side of the K74. I left it there for you.
 - **[They Ate the Angel](https://steamcommunity.com/sharedfiles/filedetails/?id=3861856810)** · [Notes](https://bergeth25-arch.github.io/broken-earth-industries/#angel) — The night market is open. So is the clinic. There’s a reason the wreck has its own fence.

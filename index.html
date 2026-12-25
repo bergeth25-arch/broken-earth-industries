@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Broken Earth Industries · XCOM 2 mods by War_Daddy</title>
-<meta name="description" content="Noon Went Black, Leviathan and 12 more public XCOM 2 War of the Chosen mods by War_Daddy. Browse screenshots, requirements and Steam links."><meta property="og:image" content="https://bergeth25-arch.github.io/broken-earth-industries/crossing.jpg"><link rel="icon" href="logo.svg">
+<meta name="description" content="Downpour, Noon Went Black and 13 more public XCOM 2 War of the Chosen mods by War_Daddy. Browse screenshots, requirements and Steam links."><meta property="og:image" content="https://bergeth25-arch.github.io/broken-earth-industries/downpour-crash.png"><link rel="icon" href="logo.svg">
 <style>
 *{box-sizing:border-box}html{background:#0b1218;color:#f4f2e9;scroll-padding-top:1rem}body{margin:0;font:17px/1.55 'Segoe UI',Arial,sans-serif;--rust:#ff6842;--ice:#72d4ff;--edge:#34444e;--muted:#bbc8ce}a{color:inherit;text-underline-offset:4px}a:hover,summary:hover{color:var(--ice)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ice);outline-offset:4px}
 nav,.row,.pager,footer,.bar{display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav,footer,.bar{justify-content:space-between}.in{width:min(90%,1360px);margin:auto}nav{padding:19px 0}.brand{font-weight:900;line-height:1.08;font-size:16px;letter-spacing:.04em;display:flex;align-items:center;gap:12px}.brand span{display:block;font:700 11px/1.3 Consolas,monospace;letter-spacing:.38em;color:var(--muted);margin-top:4px}.brand img{width:43px}nav a,.btn,.pager a{text-decoration:none}nav .row{font-weight:600;font-size:15px;gap:clamp(14px,3.1vw,52px)}.ask{color:var(--ice)}
@@ -39,30 +39,45 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 #downpour p{margin:0 0 15px;max-width:43ch}
 #downpour .film-link{display:inline-block;color:var(--ice);font-weight:700}
 #downpour .film-link:hover{text-decoration:underline}
-#downpour .advisory{font-size:.81rem;margin:10px 0 0}
+#downpour .roll{min-width:0}
+#downpour .roll img{display:block;width:100%;height:auto;border:1px solid var(--edge)}
+#downpour .roll a{display:block}
+#downpour .roll footer{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--ice);padding:10px 0;border:0;margin:0;font:700 13px/1.4 Consolas,monospace;text-transform:uppercase}
+#downpour .roll button{color:var(--ice);background:#101b24;border:1px solid var(--edge);font-size:20px;min-width:44px;height:40px;cursor:pointer}
+#downpour .roll button:is(:hover,:focus-visible){color:#091017;background:var(--rust)}
+#downpour .film-link{margin-top:8px}
+#downpour .btn{margin:3px 0 8px}
+#downpour details{margin-top:14px}
+#downpour summary{cursor:pointer;color:var(--ice);margin-bottom:10px}
+#downpour iframe{margin-top:12px}
 @media(max-width:850px){#downpour{grid-template-columns:1fr}#downpour p{max-width:62ch}#downpour .briefing{grid-row:1}}
 </style></head>
 <body><nav class="in"><a href="#home" class="brand"><img src="logo.svg" alt=""><div>BROKEN EARTH<span>INDUSTRIES</span></div></a><div class="row"><a href="#mods">Mods</a><a href="#armory">Armory</a><a href="#build">What I build</a><a class="ask" href="#request">Send an idea ↗</a></div></nav>
-<main id="home"><div class="hero"><img src="crossing.jpg" alt="A yellow movement line crosses the burned star on Main Street in Noon Went Black"><div class="in lead"><div class="tag">XCOM 2 / War of the Chosen</div><h1>Broken Earth<span>Industries</span></h1><p>I’m War_Daddy. I burned a star into Main Street. That thin yellow line is the route XCOM would like me to take.</p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234" class="btn">Noon Went Black ↗</a> <a class="browse" href="#downpour">Downpour trailer ↓</a><div class="marker">Noon Went Black &nbsp; / &nbsp; Development capture</div></div></div>
+<main id="home"><div class="hero"><img src="downpour-crash.png" alt="Snow blows across a downed Skyranger in the neon streets of Quartermaster"><div class="in lead"><div class="tag">XCOM 2 / War of the Chosen</div><h1>Broken Earth<span>Industries</span></h1><p>I’m War_Daddy. This time I’ve put your squad inside a crashed Skyranger. Where does your first blue move end?</p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308" class="btn">Downpour on Steam ↗</a> <a class="browse" href="#downpour">Screenshots &amp; trailer ↓</a><div class="marker">Downpour &nbsp; / &nbsp; In-game capture</div></div></div>
 <section class="in" id="downpour" aria-labelledby="downpour-heading">
-<iframe title="Downpour — full XCOM 2 War of the Chosen map trailer" src="https://www.youtube-nocookie.com/embed/vvI5YPFSwwI" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-<div class="briefing"><div class="tag">New map / Coming soon</div>
+<div class="roll" role="group" aria-label="Downpour in-game gallery">
+<a href="downpour-01.jpg" id="dp-full"><img id="dp-frame" src="downpour-01.jpg" alt="The crash site in Downpour" loading="lazy"></a>
+<footer><button type="button" id="dp-back" aria-label="Previous Downpour screenshot">←</button><span aria-live="polite" id="dp-caption">01 / 10 · The crash site</span><button type="button" id="dp-next" aria-label="Next Downpour screenshot">→</button></footer>
+<details><summary>Watch the trailer</summary><iframe title="Downpour — full XCOM 2 War of the Chosen map trailer" src="https://www.youtube-nocookie.com/embed/vvI5YPFSwwI" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></details></div>
+<div class="briefing"><div class="tag">Live on Steam / Map beta</div>
 <h2 id="downpour-heading">Downpour</h2>
-<p>ADVENT was waiting. The Skyranger is down in the snow. War Daddy keeps calling Menace One-Five, and nobody answers.</p>
-<p>From the wreck you can see the armory sign. Which means somebody on that roof can see you, too. Where would you send your first soldier?</p>
-<a class="film-link" href="https://www.youtube.com/watch?v=vvI5YPFSwwI">Watch the full trailer on YouTube ↗</a>
-<p class="advisory">Graphic injury and flashing lights.</p></div>
+<p>From the wreck you can see the armory sign. Which means somebody on that roof can see you, too.</p>
+<p>Quartermaster is a snowy mountain district for <strong>Neutralize Field Commander</strong>. Your squad starts inside the Skyranger. The commander is already on his way out.</p>
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308" class="btn">Get the map ↗</a> <a href="#quartermaster" data-open="quartermaster" class="browse">Mission notes</a><br>
+<a class="film-link" href="https://www.youtube.com/watch?v=vvI5YPFSwwI">Watch on YouTube ↗</a></div>
 </section>
-<section id="mods" class="in"><div class="tag">Steam Workshop / 14 public betas</div><h2>On the Workshop</h2>
-<p class="muted">Read the notes for requirements, known issues and credits. Keep a separate save before deploying. The four maps were built for Neutralize Field Commander.</p>
+<section id="mods" class="in"><div class="tag">Steam Workshop / 15 public betas</div><h2>On the Workshop</h2>
+<p class="muted">Read the notes for requirements, known issues and credits. Keep a separate save before deploying. All five maps were built for Neutralize Field Commander.</p>
 <aside id="map-sizes" aria-label="Map sizes on Steam">
-<div class="measure"><div class="tag">All four maps</div><b>571.6 MB</b><span>71% smaller since release</span></div>
-<div><p><strong>We didn’t sacrifice a single pixel of texture detail.</strong> All four maps together now take up less space than Koi Gate did on its own. I used lossless compression and let Leviathan’s 21 parcels share identical textures. Every texture kept its original resolution and all its mip levels.</p>
+<div class="measure"><div class="tag">All five maps</div><b>843.8 MB</b><span>Installed · dependencies extra</span></div>
+<div><p><strong>We didn’t sacrifice a single pixel of texture detail.</strong> Downpour’s map files shrank from 588.4 MB to 271.3 MB before release. With scripts and configuration, it installs at 272.2 MB. I used lossless compression and let Leviathan’s 21 parcels share identical textures. Every texture kept its original resolution and all its mip levels.</p>
 <details><summary>Compare installed sizes and see what I checked</summary>
-<table aria-label="Installed map sizes"><thead><tr><th scope="col">Map</th><th scope="col">First release</th><th scope="col">Now</th></tr></thead><tbody><tr><th scope="row">Noon Went Black</th><td>48.0 MB</td><td>10.6 MB</td></tr><tr><th scope="row">Leviathan</th><td>1,035.4 MB</td><td>140.6 MB</td></tr><tr><th scope="row">They Ate the Angel</th><td>275.0 MB</td><td>155.4 MB</td></tr><tr><th scope="row">Last Train at Koi Gate</th><td>627.0 MB</td><td>265.0 MB</td></tr><tr><th scope="row">Total</th><td>1,985.5 MB</td><td>571.6 MB</td></tr></tbody></table>
-<p class="fine">Installed sizes in decimal MB exclude required mods. Requirements haven’t changed. I checked the files headlessly. Every compressed package in Koi Gate, They Ate the Angel and Noon Went Black unpacked byte for byte to its original. On Leviathan, all 26,412 populated mip levels matched the original texture data. I haven’t played through these updates yet.</p></details></div></aside>
-<div class="filters" aria-label="Filter releases"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">Maps</button><button type="button" aria-pressed="false">Weapons</button><button type="button" aria-pressed="false">Armor</button><button type="button" aria-pressed="false">Enemies</button><button type="button" aria-pressed="false">Abilities</button><span id="count" aria-live="polite">14 mods</span></div>
-<div class="catalog"><article id="noon" data-cat="Maps"><a href="#noon" class="art" data-open="noon" aria-label="Read about Noon Went Black"><img src="cover-noon.jpg" alt="Noon Went Black · Development capture" loading="lazy"></a>
+<table aria-label="Installed map sizes"><thead><tr><th scope="col">Map</th><th scope="col">First release</th><th scope="col">Now</th></tr></thead><tbody><tr><th scope="row">Downpour</th><td>272.2 MB</td><td>272.2 MB</td></tr><tr><th scope="row">Noon Went Black</th><td>48.0 MB</td><td>10.6 MB</td></tr><tr><th scope="row">Leviathan</th><td>1,035.4 MB</td><td>140.6 MB</td></tr><tr><th scope="row">They Ate the Angel</th><td>275.0 MB</td><td>155.4 MB</td></tr><tr><th scope="row">Last Train at Koi Gate</th><td>627.0 MB</td><td>265.0 MB</td></tr><tr><th scope="row">Total</th><td>2,257.7 MB</td><td>843.8 MB</td></tr></tbody></table>
+<p class="fine">Installed sizes in decimal MB exclude required mods. Requirements haven’t changed. I checked the files headlessly. Every compressed package in Downpour, Koi Gate, They Ate the Angel and Noon Went Black unpacked byte for byte to its original. On Leviathan, all 26,412 populated mip levels matched the original texture data. I haven’t played through these updates yet.</p></details></div></aside>
+<div class="filters" aria-label="Filter releases"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">Maps</button><button type="button" aria-pressed="false">Weapons</button><button type="button" aria-pressed="false">Armor</button><button type="button" aria-pressed="false">Enemies</button><button type="button" aria-pressed="false">Abilities</button><span id="count" aria-live="polite">15 mods</span></div>
+<div class="catalog"><article id="quartermaster" data-cat="Maps"><a href="#quartermaster" class="art" data-open="quartermaster" aria-label="Read about Downpour"><img src="cover-downpour.jpg" alt="Downpour · Quartermaster" loading="lazy"></a>
+<div class="cardtext"><small>Maps / In-game capture</small><h3>Downpour</h3><span class="map-weight">272.2 MB installed</span><p>The Skyranger is down. Six good seats, one very exposed ramp.</p></div>
+<div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308">Steam ↗</a><a href="#quartermaster" data-open="quartermaster">Read notes</a></div></article><article id="noon" data-cat="Maps"><a href="#noon" class="art" data-open="noon" aria-label="Read about Noon Went Black"><img src="cover-noon.jpg" alt="Noon Went Black · Development capture" loading="lazy"></a>
  <div class="cardtext"><small>Maps / Development capture</small><h3>Noon Went Black</h3><span class="map-weight">10.6 MB installed</span><p>I burned a star into Main Street. XCOM drew a yellow line straight through it.</p></div>
  <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234">Steam ↗</a><a href="#noon" data-open="noon">Read notes</a></div></article><article id="leviathan" data-cat="Maps"><a href="#leviathan" class="art" data-open="leviathan" aria-label="Read about Leviathan"><img src="cover-leviathan.jpg" alt="Leviathan · Blender preview" loading="lazy"></a>
  <div class="cardtext"><small>Maps / Blender preview</small><h3>Leviathan</h3><span class="map-weight">140.6 MB installed</span><p>The shipbreakers cut a hole in the side of the K74. I left it there for you.</p></div>
@@ -90,7 +105,13 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
  <div class="cardtext"><small>Enemies / Promotional art</small><h3>The Bellwarden</h3><p>I gave an ADVENT Priest ruler reactions. Then I gave him a choir.</p></div>
  <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861849114">Steam ↗</a><a href="#bellwarden" data-open="bellwarden">Read notes</a></div></article><article id="arctic" data-cat="Abilities"><a href="#arctic" class="art" data-open="arctic" aria-label="Read about Arctic Push"><img src="arctic-ground-strike.jpg" alt="Arctic Push ground strike captured in-game" loading="lazy"></a>
  <div class="cardtext"><small>Abilities / In-game capture</small><h3>Arctic Push</h3><p>Six enemy turns frozen solid. A five-turn cooldown. I know what you’re thinking.</p></div>
- <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861875018">Steam ↗</a><a href="#arctic" data-open="arctic">Read notes</a></div></article></div><dialog id="info-noon" aria-labelledby="title-noon"><div class="top"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234">Open on Steam ↗</a><form method="dialog"><button>Close ×</button></form></div><div class="bodycopy"><h2 id="title-noon">Noon Went Black</h2><p class="map-weight">10.6 MB installed · Down from 48.0 MB</p><p>If you look at the first picture, you’ll see an enormous black star burned into the middle of an intersection, a fire at every point and, running right through the center of it, a thin yellow line.</p>
+ <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861875018">Steam ↗</a><a href="#arctic" data-open="arctic">Read notes</a></div></article></div><dialog id="info-quartermaster" aria-labelledby="title-quartermaster"><div class="top"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308">Open on Steam ↗</a><form method="dialog"><button>Close ×</button></form></div><div class="bodycopy">
+<h2 id="title-quartermaster">Downpour</h2><p class="map-weight">Quartermaster · 272.2 MB installed</p>
+<p>The neon sign is still on at the armory. I spent a surprising amount of time arranging the grenades behind the counter. You can admire them from cover. You can’t take them home.</p>
+<h3>Before you deploy</h3><p>This 160 × 96 map can appear on newly generated <strong>Neutralize Field Commander</strong> missions. You need War of the Chosen and the <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495">Community Highlander</a>. Follow its Alien Hunters instructions if applicable. The laundry uses a Tactical Legacy Pack effect. I tested with that pack installed. Enable one copy of the map and save before mission generation.</p>
+<h3>Beta notes</h3><p>The compressed map loaded and passed a movement and enemy-turn check. I checked the mission filter separately. A full standalone campaign mission and Long War of the Chosen remain untested. You may see snow indoors when the roof cuts away.</p>
+<p>Thank you for trying this one. I’d love to know where you moved first and what you’d change for the next release. Good or bad, please leave a comment on <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308">Steam</a>.</p>
+<p>War_Daddy / Broken Earth Industries · Unofficial fan project built with AI assistance. Thanks to the Community Highlander team, the XCOM modding community, Firaxis Games and 2K.</p></div></dialog><dialog id="info-noon" aria-labelledby="title-noon"><div class="top"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234">Open on Steam ↗</a><form method="dialog"><button>Close ×</button></form></div><div class="bodycopy"><h2 id="title-noon">Noon Went Black</h2><p class="map-weight">10.6 MB installed · Down from 48.0 MB</p><p>If you look at the first picture, you’ll see an enormous black star burned into the middle of an intersection, a fire at every point and, running right through the center of it, a thin yellow line.</p>
 <p>That’s the way XCOM would like me to go.</p>
 <p>I’m going to have a look around the back of the diner.</p>
 <h3>Noon Went Black</h3>
@@ -437,6 +458,17 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 </main><footer class="in"><p>Broken Earth Industries · An unofficial XCOM 2 fan project by War_Daddy. XCOM 2 belongs to Firaxis Games and 2K. Built with Blender, Adobe Substance tools and AI assistance from Codex and Claude. See each Steam page for credits and testing notes.</p><a href="#home">Back to top ↑</a></footer>
 <script>
 const byId=id=>document.getElementById(id);
+const downpourScenes=["The crash site", "Deployment", "First contact", "Flight deck", "The high pass", "The armory", "Behind the counter", "The shop floor", "The hunt", "Last light"];
+let dpIndex=0;
+function dpStep(step){
+ dpIndex=(dpIndex+step+downpourScenes.length)%downpourScenes.length;
+ const n=String(dpIndex+1).padStart(2,'0'),name=downpourScenes[dpIndex];
+ byId('dp-full').href=byId('dp-frame').src='downpour-'+n+'.jpg';
+ byId('dp-frame').alt=name+' in Downpour';
+ byId('dp-caption').textContent=n+' / 10 · '+name;
+}
+byId('dp-next').onclick=()=>dpStep(1);
+byId('dp-back').onclick=()=>dpStep(-1);
 const views=[[5,'Station entrance'],[1,'Neon koi'],[2,'Market street'],[3,'Diner interior'],[4,'Squad on the boulevard']];
 let at=0;
 function show(delta){at=(at+delta+views.length)%views.length;const [n,title]=views[at];byId('full').href=byId('scene').src='koi'+n+'.jpg';byId('scene').alt=title+' in a Koi Gate test mission';byId('caption').textContent='0'+(at+1)+' / 05 · '+title}
