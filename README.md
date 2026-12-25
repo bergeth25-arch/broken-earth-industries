@@ -4,6 +4,10 @@
 
 [Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [Instagram @edb_nyc](https://www.instagram.com/edb_nyc/)
 
+**Coming soon · DOWNPOUR** — [Watch the full map trailer](https://www.youtube.com/watch?v=vvI5YPFSwwI) · [Mission briefing](https://bergeth25-arch.github.io/broken-earth-industries/#downpour)
+
+The Skyranger is down outside the armory. Menace One-Five has gone quiet. Where would you make your first move? The trailer contains graphic injury and flashing lights.
+
 I love this game and the people who keep it going. It would mean a lot if you subscribed on Steam and left a comment. Tell me what worked, what drove you up the wall and what you want me to build next.
 
 ## Four maps, 571.6 MB total

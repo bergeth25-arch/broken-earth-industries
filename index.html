@@ -32,9 +32,27 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 .catalog .map-weight{margin:0 0 9px;display:block}
 .bodycopy .map-weight{margin:8px 0 20px}
 @media(max-width:720px){#map-sizes{grid-template-columns:minmax(0,1fr)}#map-sizes table{font-size:13px}#map-sizes th,#map-sizes td{padding-left:5px}}
+
+#downpour{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,66px)}
+#downpour iframe{display:block;background:#060a0e;width:100%;aspect-ratio:16/9;border:1px solid var(--edge)}
+#downpour h2{font-size:clamp(42px,5vw,78px);margin:14px 0 16px}
+#downpour p{margin:0 0 15px;max-width:43ch}
+#downpour .film-link{display:inline-block;color:var(--ice);font-weight:700}
+#downpour .film-link:hover{text-decoration:underline}
+#downpour .advisory{font-size:.81rem;margin:10px 0 0}
+@media(max-width:850px){#downpour{grid-template-columns:1fr}#downpour p{max-width:62ch}#downpour .briefing{grid-row:1}}
 </style></head>
 <body><nav class="in"><a href="#home" class="brand"><img src="logo.svg" alt=""><div>BROKEN EARTH<span>INDUSTRIES</span></div></a><div class="row"><a href="#mods">Mods</a><a href="#armory">Armory</a><a href="#build">What I build</a><a class="ask" href="#request">Send an idea ↗</a></div></nav>
-<main id="home"><div class="hero"><img src="crossing.jpg" alt="A yellow movement line crosses the burned star on Main Street in Noon Went Black"><div class="in lead"><div class="tag">XCOM 2 / War of the Chosen</div><h1>Broken Earth<span>Industries</span></h1><p>I’m EDB_25. I burned a star into Main Street. That thin yellow line is the route XCOM would like me to take.</p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234" class="btn">Noon Went Black ↗</a> <a class="browse" href="#mods">All 14 mods ↓</a><div class="marker">Noon Went Black &nbsp; / &nbsp; Development capture</div></div></div>
+<main id="home"><div class="hero"><img src="crossing.jpg" alt="A yellow movement line crosses the burned star on Main Street in Noon Went Black"><div class="in lead"><div class="tag">XCOM 2 / War of the Chosen</div><h1>Broken Earth<span>Industries</span></h1><p>I’m EDB_25. I burned a star into Main Street. That thin yellow line is the route XCOM would like me to take.</p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234" class="btn">Noon Went Black ↗</a> <a class="browse" href="#downpour">Downpour trailer ↓</a><div class="marker">Noon Went Black &nbsp; / &nbsp; Development capture</div></div></div>
+<section class="in" id="downpour" aria-labelledby="downpour-heading">
+<iframe title="Downpour — full XCOM 2 War of the Chosen map trailer" src="https://www.youtube-nocookie.com/embed/vvI5YPFSwwI" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<div class="briefing"><div class="tag">New map / Coming soon</div>
+<h2 id="downpour-heading">Downpour</h2>
+<p>ADVENT was waiting. The Skyranger is down in the snow. War Daddy keeps calling Menace One-Five, and nobody answers.</p>
+<p>From the wreck you can see the armory sign. Which means somebody on that roof can see you, too. Where would you send your first soldier?</p>
+<a class="film-link" href="https://www.youtube.com/watch?v=vvI5YPFSwwI">Watch the full trailer on YouTube ↗</a>
+<p class="advisory">Graphic injury and flashing lights.</p></div>
+</section>
 <section id="mods" class="in"><div class="tag">Steam Workshop / 14 public betas</div><h2>On the Workshop</h2>
 <p class="muted">Read the notes for requirements, known issues and credits. Keep a separate save before deploying. The four maps were built for Neutralize Field Commander.</p>
 <aside id="map-sizes" aria-label="Map sizes on Steam">
