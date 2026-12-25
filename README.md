@@ -31,7 +31,7 @@ Downpour’s map files compressed from 588.4 MB to 271.3 MB before launch. The s
 
 **63% smaller across the five releases.** Installed sizes in decimal MB exclude required mods. Requirements haven’t changed.
 
-I checked the files headlessly. Every compressed package in Downpour, Koi Gate, They Ate the Angel and Noon Went Black unpacked byte for byte to its original. On Leviathan, all 26,412 populated mip levels matched the original texture data. I haven’t played through these updates yet.
+I checked the files headlessly. Every compressed package in Downpour, Koi Gate, They Ate the Angel and Noon Went Black unpacked byte for byte to its original. On Leviathan, all 26,412 populated mip levels matched the original texture data.
 
 ## [Noon Went Black](https://steamcommunity.com/sharedfiles/filedetails/?id=3861903234)
 
