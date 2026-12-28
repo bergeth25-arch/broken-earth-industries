@@ -4,6 +4,20 @@
 
 [Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [War_Daddy on Instagram](https://www.instagram.com/edb_nyc/)
 
+## [The Broken · Coming soon](https://www.youtube.com/watch?v=TKSUvqNtiw8)
+
+At Polina Guseva’s funeral, Richard Thompson stood at attention in the rain while they handed her mother the flag.
+
+He held it together until someone took her name off her locker.
+
+Then, one night aboard the Avenger, a voice came over his radio. It was Polina’s. She said just one word.
+
+“Richard.”
+
+In The Broken, the soldiers you buried are coming back for the ones you have left. Three new enemies can abduct members of your squad and board the Avenger.
+
+[Watch the cinematic trailer on YouTube](https://www.youtube.com/watch?v=TKSUvqNtiw8) · 5:01 · AI-assisted · Flashing lights, violence and family loss.
+
 ## [Downpour · Quartermaster is live on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308)
 
 [![The Skyranger lies in the snow outside the neon-lit storefronts of Quartermaster](downpour-01.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308)
