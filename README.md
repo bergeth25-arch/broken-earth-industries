@@ -28,7 +28,7 @@ The Avenger has been boarded. Fight inside the ship in a new **Avenger Defense m
 
 [Play both videos on the Broken Earth Industries gallery](https://bergeth25-arch.github.io/broken-earth-industries/#nw-videos)
 
-*Four in-game test captures. The trailer includes AI-assisted animation and flashing lights. The gameplay clip has added sound.*
+*Four in-game test captures. The trailer contains flashing lights and loud impacts. The gameplay clip has added sound.*
 
 [War-Daddy’s Workshop](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Join the discussion on Reddit](https://www.reddit.com/r/xcom2mods/comments/1yx4pa4/night_watch_wotc_the_avenger_has_been_boarded/)
 
