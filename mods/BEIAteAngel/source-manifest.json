@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "title": "They Ate the Angel",
+  "mod": "BEIAteAngel",
+  "workshop_id": "3861856810",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 4,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "BEIAteAngel.XComMod": {
+      "sha256": "9175e0ac9d023960fda855ca0d371c30ce28087661fd37ab296acb774688ad48",
+      "bytes": 249
+    },
+    "Config/XComBEIAngelDressing.ini": {
+      "sha256": "eb4ee7f41198c2ada1e862987eb1d8a55c8a67a7db9df5b7fa93badf0e1dee4b",
+      "bytes": 246896
+    },
+    "Config/XComBEIAngelWeather.ini": {
+      "sha256": "f0558710361250c8e2ecfe5e8c2495742ab967ff6ca8830dd65c88cc0528ffef",
+      "bytes": 83
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "46c83b02be557a323c915314df8d41c4d2237ff7945eb7688056ac122aa3e4ee",
+      "bytes": 57
+    },
+    "Config/XComGame.ini": {
+      "sha256": "056bd21e27f03aac3e39695df94e25e6a0d22e4488b81ee12fabf72384d69758",
+      "bytes": 1231
+    },
+    "Config/XComMaps.ini": {
+      "sha256": "edc625a9686260dcf84a510a4090e97260934219b52ffc1b62b09f30bc7095af",
+      "bytes": 329
+    },
+    "Config/XComParcels.ini": {
+      "sha256": "10162cdf4695653b515255031d4cf5b727696ffd8009ed3894b6b3b2035c1ce1",
+      "bytes": 5249
+    },
+    "Config/XComPlots.ini": {
+      "sha256": "142b014c1206cac7ca44b849afc0a574251d9df4a670b008fb89b2ae7c2bb294",
+      "bytes": 1145
+    },
+    "README.md": {
+      "sha256": "6b5d2f94238c153b1d23901b47037eab0a3d769e89a45a496c5995bc6b8d17a2",
+      "bytes": 1566
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "d681f71abfd455b497442225ff3abf370e18060505636e916d95778b2667c6ee",
+      "bytes": 3995
+    },
+    "Src/BEIAteAngel/Classes/BEIAngelDressing.uc": {
+      "sha256": "52b5b9034e49bd44f94e6d141810d32392cad5752df8f97752eb9b2cc94c34a4",
+      "bytes": 16030
+    },
+    "Src/BEIAteAngel/Classes/BEIAngelDressing_UISL.uc": {
+      "sha256": "6a6363764bed3ff1c8036e80e9e9bacf9226a56b0ddc100b6164793e588731af",
+      "bytes": 352
+    },
+    "Src/BEIAteAngel/Classes/BEIAngelWeather.uc": {
+      "sha256": "797ac6570f66f1a4ac73508ba9a39ee2a6c0bd83d541ed0e36a202aac95806f8",
+      "bytes": 1188
+    },
+    "Src/BEIAteAngel/Classes/X2DownloadableContentInfo_BEIAteAngel.uc": {
+      "sha256": "c946d1327b258f1bdff641f436c8dd8e1989e484dcfd1edc4d8c00c06b68bc26",
+      "bytes": 11599
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "BEIAteAngel.u": "3aea2e5e8bca3271a6d72020e25f3610c52abb7953a3cd62072193690d640926"
+  }
+}

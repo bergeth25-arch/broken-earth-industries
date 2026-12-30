@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "title": "Last Train at Koi Gate",
+  "mod": "BEIKoiGate",
+  "workshop_id": "3861804364",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 3,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "BEIKoiGate.XComMod": {
+      "sha256": "89694ed2c825568111246aabd4ed855fa9250fa59bf8ddf1e68bbcc90f36dcb2",
+      "bytes": 252
+    },
+    "Config/XComBEIKoiDressing.ini": {
+      "sha256": "3f5c066345258137bf540c55df072cd2422e41b7f5e10c61215a32582e284235",
+      "bytes": 114336
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "26b11a950de9307a9c8ad593f8f21162f82bd10c4b6ce4e5603f7d45d6607057",
+      "bytes": 56
+    },
+    "Config/XComGame.ini": {
+      "sha256": "d8ab8f5b459add30159e7504a545e26063b022d28f8297d4b44235baa88692eb",
+      "bytes": 1200
+    },
+    "Config/XComMaps.ini": {
+      "sha256": "bd42d060d48c12f75ee3db52422374c3209f97af765f49cc7a19dcd729c8fd12",
+      "bytes": 327
+    },
+    "Config/XComParcels.ini": {
+      "sha256": "6efb704208935d9298ebc22b379d7ea58fb1eac553762e8fc362d57060c1d0c1",
+      "bytes": 4841
+    },
+    "Config/XComPlots.ini": {
+      "sha256": "9d0e41513bdaacaef86914440828f74ab4c22b3a71de4904a8e4ed6d21d7e366",
+      "bytes": 1536
+    },
+    "README.md": {
+      "sha256": "59dc2c0854c3bd25d800f427c2eec1bdd6bbf034b2a1b61afc83431a5eb1a852",
+      "bytes": 1564
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "5c728cd1bedaca8ad8a40fb60b04fbe16ff9ee4bc5195df47264f49cd9709e03",
+      "bytes": 3642
+    },
+    "Src/BEIKoiGate/Classes/BEIKoiDressing.uc": {
+      "sha256": "bea70ce1c938944b0c1aa3201b8f23db2c0f56761fd8c1764deec7c4257c8914",
+      "bytes": 15918
+    },
+    "Src/BEIKoiGate/Classes/BEIKoiDressing_UISL.uc": {
+      "sha256": "dc5701ea4e81826b0d9156bf148322f37f2b129d18abe5f988cd74c0a0a32e30",
+      "bytes": 344
+    },
+    "Src/BEIKoiGate/Classes/X2DownloadableContentInfo_BEIKoiGate.uc": {
+      "sha256": "b6c8bbc9d63eaac20b17cda413a21e051cc7fcb633cee048c0194eba473840f1",
+      "bytes": 11581
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "BEIKoiGate.u": "c46e7bc6b4e830854739ac21a457efded000e10f1dbc6fa725f0dc502f754ad6"
+  }
+}

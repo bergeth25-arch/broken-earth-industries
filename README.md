@@ -4,6 +4,14 @@
 
 [Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [War_Daddy on Instagram](https://www.instagram.com/edb_nyc/)
 
+<!-- mod-source-catalog -->
+## Browse and download the mod code
+
+Source code and configuration for all **15 public betas** are now available. Start with the [source catalog](mods/README.md), [download all sources](https://github.com/bergeth25-arch/broken-earth-industries/releases/download/source-2026-12-30/broken-earth-industries-all-sources.zip), or choose an individual ZIP on the [source downloads page](https://bergeth25-arch.github.io/broken-earth-industries/source.html). Each mod includes dependency links, credits, beta notes and SHA-256 file hashes.
+
+These are code downloads for reading and development. Complete playable builds remain on Steam. Night Watch and The Broken are not included. See [development setup](BUILDING.md) and [source rights and attribution](SOURCE-NOTICE.md).
+<!-- /mod-source-catalog -->
+
 ## NIGHT WATCH
 
 Mission and map launch **December 30, 2026 · 9 PM EST** · Broken Earth Industries
@@ -140,6 +148,6 @@ Tell me what you want your squad to face and which mods you use. A screenshot, s
 
 ## About the gallery
 
-This repository holds the website and its public preview media. Get playable builds from Steam. The star and Koi Gate images are development captures. The gallery labels renders and promotional art separately. Check each release for its dependencies, credits and limitations.
+This repository holds the website, public preview media, and source code and configuration for the 15 public betas. Get complete playable builds from Steam. The star and Koi Gate images are development captures. The gallery labels renders and promotional art separately. Check each release for its dependencies, credits and limitations.
 
 XCOM 2 is by Firaxis Games and 2K. Created with Blender and Adobe Substance tools, with AI assistance from Codex and Claude. Thanks to the modders whose work makes these projects possible.

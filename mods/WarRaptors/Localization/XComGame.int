@@ -1,0 +1,22 @@
+[WRR_Kestrel X2WeaponTemplate]
+FriendlyName="Raptor | Kestrel"
+FriendlyNamePlural="Raptor | Kestrel"
+AbilityDescName="Raptor | Kestrel"
+BriefSummary="A gunmetal finish under worn yellow squad stripes. Field wiring feeds a violet rail."
+TacticalText="A Darklance-pattern sniper rifle. Firing costs one action."
+
+
+[WRR_Vulture X2WeaponTemplate]
+FriendlyName="Raptor | Vulture"
+FriendlyNamePlural="Raptor | Vulture"
+AbilityDescName="Raptor | Vulture"
+BriefSummary="A replacement heat shield and scorched red plates surround a red-orange rail."
+TacticalText="A Darklance-pattern sniper rifle. Firing costs one action."
+
+
+[WRR_North41 X2WeaponTemplate]
+FriendlyName="Raptor | North 41"
+FriendlyNamePlural="Raptor | North 41"
+AbilityDescName="Raptor | North 41"
+BriefSummary="Winter paint worn through to petrol blue. Three replacement cells feed an ice-blue rail."
+TacticalText="A Darklance-pattern sniper rifle. Firing costs one action."

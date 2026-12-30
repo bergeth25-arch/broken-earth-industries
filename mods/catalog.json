@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-30",
+  "release_tag": "source-2026-12-30",
+  "scope": "15 public betas only; Night Watch and The Broken excluded",
+  "mods": [
+    {
+      "title": "Downpour",
+      "mod": "BEIDownpour",
+      "category": "Maps",
+      "workshop_id": "3863096308",
+      "gallery_anchor": "quartermaster",
+      "download": "downpour-source.zip",
+      "classes": 6,
+      "source_status": "6 UnrealScript classes + configuration",
+      "source_files": 14
+    },
+    {
+      "title": "Noon Went Black",
+      "mod": "BEINoonBlack",
+      "category": "Maps",
+      "workshop_id": "3861903234",
+      "gallery_anchor": "noon",
+      "download": "noon-source.zip",
+      "classes": 3,
+      "source_status": "3 UnrealScript classes + configuration",
+      "source_files": 10
+    },
+    {
+      "title": "Leviathan",
+      "mod": "BEILeviathan",
+      "category": "Maps",
+      "workshop_id": "3861888535",
+      "gallery_anchor": "leviathan",
+      "download": "leviathan-source.zip",
+      "classes": 5,
+      "source_status": "5 UnrealScript classes + configuration",
+      "source_files": 13
+    },
+    {
+      "title": "They Ate the Angel",
+      "mod": "BEIAteAngel",
+      "category": "Maps",
+      "workshop_id": "3861856810",
+      "gallery_anchor": "angel",
+      "download": "angel-source.zip",
+      "classes": 4,
+      "source_status": "4 UnrealScript classes + configuration",
+      "source_files": 12
+    },
+    {
+      "title": "Last Train at Koi Gate",
+      "mod": "BEIKoiGate",
+      "category": "Maps",
+      "workshop_id": "3861804364",
+      "gallery_anchor": "koi",
+      "download": "koi-source.zip",
+      "classes": 3,
+      "source_status": "3 UnrealScript classes + configuration",
+      "source_files": 10
+    },
+    {
+      "title": "Red Vesper",
+      "mod": "BEIRedVesper",
+      "category": "Weapons",
+      "workshop_id": "3861875137",
+      "gallery_anchor": "vesper",
+      "download": "vesper-source.zip",
+      "classes": 3,
+      "source_status": "3 UnrealScript classes + configuration",
+      "source_files": 7
+    },
+    {
+      "title": "Winkler Combat Axes",
+      "mod": "MapleAxes",
+      "category": "Weapons",
+      "workshop_id": "3861866764",
+      "gallery_anchor": "winkler",
+      "download": "winkler-source.zip",
+      "classes": 5,
+      "source_status": "5 UnrealScript classes + configuration",
+      "source_files": 9
+    },
+    {
+      "title": "Mjolnir & Stormbreaker",
+      "mod": "EndgameThrows",
+      "category": "Weapons",
+      "workshop_id": "3861849279",
+      "gallery_anchor": "throw",
+      "download": "throw-source.zip",
+      "classes": 10,
+      "source_status": "10 UnrealScript classes + configuration",
+      "source_files": 14
+    },
+    {
+      "title": "Darklance, Rebuilt",
+      "mod": "DarklanceRebuilt",
+      "category": "Weapons",
+      "workshop_id": "3861831126",
+      "gallery_anchor": "darklance",
+      "download": "darklance-source.zip",
+      "classes": 2,
+      "source_status": "2 UnrealScript classes + configuration",
+      "source_files": 7
+    },
+    {
+      "title": "Raptor Field Refits",
+      "mod": "WarRaptors",
+      "category": "Weapons",
+      "workshop_id": "3861829019",
+      "gallery_anchor": "raptor",
+      "download": "raptor-source.zip",
+      "classes": 3,
+      "source_status": "3 UnrealScript classes + configuration",
+      "source_files": 7
+    },
+    {
+      "title": "Raptor EX",
+      "mod": "EXMerlin",
+      "category": "Weapons",
+      "workshop_id": "3861829199",
+      "gallery_anchor": "raptor-ex",
+      "download": "raptor-ex-source.zip",
+      "classes": 2,
+      "source_status": "2 UnrealScript classes + configuration",
+      "source_files": 6
+    },
+    {
+      "title": "Wraith EX",
+      "mod": "EXTrio",
+      "category": "Weapons",
+      "workshop_id": "3861831549",
+      "gallery_anchor": "wraith",
+      "download": "wraith-source.zip",
+      "classes": 4,
+      "source_status": "4 UnrealScript classes + configuration",
+      "source_files": 8
+    },
+    {
+      "title": "Warden Forge",
+      "mod": "BEIWardenForge",
+      "category": "Armor",
+      "workshop_id": "3861785535",
+      "gallery_anchor": "warden-forge",
+      "download": "warden-forge-source.zip",
+      "classes": 0,
+      "source_status": "Configuration source",
+      "source_files": 4
+    },
+    {
+      "title": "The Bellwarden",
+      "mod": "Bellwarden",
+      "category": "Enemies",
+      "workshop_id": "3861849114",
+      "gallery_anchor": "bellwarden",
+      "download": "bellwarden-source.zip",
+      "classes": 9,
+      "source_status": "9 UnrealScript classes + configuration",
+      "source_files": 18
+    },
+    {
+      "title": "Arctic Push",
+      "mod": "BEIArcticPush",
+      "category": "Abilities",
+      "workshop_id": "3861875018",
+      "gallery_anchor": "arctic",
+      "download": "arctic-source.zip",
+      "classes": 5,
+      "source_status": "5 UnrealScript classes + configuration",
+      "source_files": 10
+    }
+  ]
+}

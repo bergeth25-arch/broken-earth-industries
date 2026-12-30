@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "title": "Warden Forge",
+  "mod": "BEIWardenForge",
+  "workshop_id": "3861785535",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 0,
+  "source_basis": "Configuration-only cosmetic mod; the selected release has no UnrealScript package.",
+  "files": {
+    "BEIWardenForge.XComMod": {
+      "sha256": "4701158beb5b7c688dfe12b7003513038c27e5b40d6177778cd79c6fbcfe6100",
+      "bytes": 298
+    },
+    "Config/XComContent.ini": {
+      "sha256": "a4b481b0825df06e608c4e6000c1dbae117a033a98511f3c7e53960cadc2e9b3",
+      "bytes": 14064
+    },
+    "Localization/XComGame.int": {
+      "sha256": "1667996a7595190a2abc9d40e0cef8089e1b483954291046731ab4fb8b79b8ef",
+      "bytes": 8566
+    },
+    "README.md": {
+      "sha256": "8841cf4fc4c395e58b3a58dab997602e5518d9cab8a93fc615b42036969200c4",
+      "bytes": 1549
+    },
+    "Readme.txt": {
+      "sha256": "0e7490fa51581882110a683ee5b5ef444a10974cff6d3c6e797c6e09ad86c635",
+      "bytes": 1224
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "dee5ba3d00be21453e838a9c0eaab70a1534a2f4b86e80957e83e6f4a5371266",
+      "bytes": 2806
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {}
+}

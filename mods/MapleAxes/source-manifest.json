@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "title": "Winkler Combat Axes",
+  "mod": "MapleAxes",
+  "workshop_id": "3861866764",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 5,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "Config/XComEngine.ini": {
+      "sha256": "6503b2adb2af71c305653c66bb1a5bedbf61bf28ec906ddfe20358c96cc6d30a",
+      "bytes": 55
+    },
+    "Config/XComGame.ini": {
+      "sha256": "b2b430f33aeadab157665c2d171b7022199570b797b7a4ae636fb2d808c19cdb",
+      "bytes": 76
+    },
+    "Localization/XComGame.int": {
+      "sha256": "a73d6496582cbe5d140410c89dc8e422efda402e9ecb62224da996df3e0eb34b",
+      "bytes": 4738
+    },
+    "MapleAxes.XComMod": {
+      "sha256": "a5e16df60fdb9646f596699713f74ecfd86748baaeb1208cd7b287696a3cce93",
+      "bytes": 244
+    },
+    "README.md": {
+      "sha256": "630f6488935f86c591047c59c18b1538d84eb732baeae53132600e19f3ef615d",
+      "bytes": 1620
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "ddbbdc01f999d7dc80bd9831d9f77edc2faed7607317631d0644899f70bf96ca",
+      "bytes": 2858
+    },
+    "Src/MapleAxes/Classes/MWAThrownProp.uc": {
+      "sha256": "820dc3b2abd939b130d4cd821e5e562347f3174e669cee319158f010d1b9fb81",
+      "bytes": 1804
+    },
+    "Src/MapleAxes/Classes/X2Ability_MapleAxes.uc": {
+      "sha256": "dc08acf0d651c5a0cc82721e78b0f1f2715767d6a0a1729f31e20e9255c04ae1",
+      "bytes": 572
+    },
+    "Src/MapleAxes/Classes/X2Action_MWAThrow.uc": {
+      "sha256": "498fa7f51208185a6820456d3445437b031bc6caa8216ffadc26bfb0b6e1eb57",
+      "bytes": 7799
+    },
+    "Src/MapleAxes/Classes/X2DownloadableContentInfo_MapleAxes.uc": {
+      "sha256": "d3b14b8fc46e9a2007c5536ca1ed20194396811f49abdbf6082f2c4aafba50ff",
+      "bytes": 1280
+    },
+    "Src/MapleAxes/Classes/X2Item_MapleAxes.uc": {
+      "sha256": "8be6599c70c33c7152cb2ed5203932251ef0f7128bfcb9ab4a9cf7414bf76b54",
+      "bytes": 2704
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "MapleAxes.u": "462459df03eee9f5f63659bddbd6568c420c26f171ed1b8c98b31adba83e45c8"
+  }
+}

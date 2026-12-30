@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "title": "Darklance, Rebuilt",
+  "mod": "DarklanceRebuilt",
+  "workshop_id": "3861831126",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 2,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "Config/XComDarklanceRebuilt.ini": {
+      "sha256": "a22257c34b3aa310b2b0a32739d1e9aeee9c758c8e330421653772c8d4844447",
+      "bytes": 459
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "218b148049d33d277caf59f25a8884f9c06153ce17a0229cfba4c0ec0fda4d25",
+      "bytes": 62
+    },
+    "Config/XComGame.ini": {
+      "sha256": "db3353f6e1d55fdb115309511797aee4c7cd808992e686241e02c1a8b63192b3",
+      "bytes": 97
+    },
+    "DarklanceRebuilt.XComMod": {
+      "sha256": "9f032aa8f1194c38dde70a24c857124522b7fa59b73f1f7e99941bf238586c88",
+      "bytes": 193
+    },
+    "Localization/XComGame.int": {
+      "sha256": "a8ea43b9a579dcd98d77a1c6cd843fdb03803a483871ca023f199438a22d554f",
+      "bytes": 1180
+    },
+    "README.md": {
+      "sha256": "b321b7c5990f88ae51559e910b6e9ef3fd4d7f9bef8b90ff7e4e983c1332515c",
+      "bytes": 1637
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "074c15beeb8a326c482daa87525dcb7317167819e12b2aa72d0bb174f86aa230",
+      "bytes": 2367
+    },
+    "Src/DarklanceRebuilt/Classes/X2DownloadableContentInfo_DarklanceRebuilt.uc": {
+      "sha256": "8bb49204874e154ff309cfd883df2655fe84d762ded83e7e4488b6e247861fc9",
+      "bytes": 85
+    },
+    "Src/DarklanceRebuilt/Classes/X2Item_DarklanceRebuilt.uc": {
+      "sha256": "a0b49dc68aa8a814b4f867d465a10d4467b9f5ce46cbcfcf9f0f831c79e34b7e",
+      "bytes": 2414
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "DarklanceRebuilt.u": "cdba6e09186e6d48a6ddf917071478ae58c9e83eec92c4746cf048b356d85f52"
+  }
+}

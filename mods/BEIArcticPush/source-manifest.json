@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "title": "Arctic Push",
+  "mod": "BEIArcticPush",
+  "workshop_id": "3861875018",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 5,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "BEIArcticPush.XComMod": {
+      "sha256": "4ffd00fa60ee9edddb9c644bc6aa02c59f900438c77f557e89c5e2d037fccc96",
+      "bytes": 181
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "b014c4ac56ac31a187eeb74efa629b56fb205348d65365e5c35048c4209abbb2",
+      "bytes": 118
+    },
+    "Config/XComGame.ini": {
+      "sha256": "d331b41dbf6ca7da2312de5108262907483708e8c335e6f617bf3356117cd38c",
+      "bytes": 155
+    },
+    "Config/XComZZPsiSeal.ini": {
+      "sha256": "0268e9ce9aac6efaee8837b39078b3671d53cd0ff0583ce3a9ebcccd0ef8cede",
+      "bytes": 1048
+    },
+    "Localization/XComGame.int": {
+      "sha256": "37f3227068594ba466d12cbfa8a754d137a88178fe5fd3f94b5c82e4d7cc9502",
+      "bytes": 553
+    },
+    "README.md": {
+      "sha256": "8c3ce462b98e9f1c261456266e45896ac77045bd8115eb642227ef5b4c742341",
+      "bytes": 1618
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "4667e3ecb53783e9f9483ddc2bb8585cce7e27709acfb8674043736dc1cced48",
+      "bytes": 3750
+    },
+    "Src/BEIArcticPush/Classes/X2Ability_ZZPsiSeal.uc": {
+      "sha256": "c5cea3bfc019bc84cc4e14627163e506fa949c3496427dd0e6fa29626d030f5e",
+      "bytes": 10677
+    },
+    "Src/BEIArcticPush/Classes/X2Action_ZZPlayAkEvent.uc": {
+      "sha256": "06b6a0f906e80f937a6ac62eb5e43b93196bb9821434789babf4024f85fd9f38",
+      "bytes": 2330
+    },
+    "Src/BEIArcticPush/Classes/X2DownloadableContentInfo_BEIArcticPush.uc": {
+      "sha256": "e2d25a1b71ae2df8bf26b580bb8b09bd05d84bde32d316a49782b5012f4d62a6",
+      "bytes": 1041
+    },
+    "Src/BEIArcticPush/Classes/X2Effect_ZZArcticFreeze.uc": {
+      "sha256": "201cbc9fc22c22b28b28023c6ec4c4b84a4c256b5e5374bb9d1d8f2aeb0921d8",
+      "bytes": 2261
+    },
+    "Src/BEIArcticPush/Classes/ZZAkEventHolder.uc": {
+      "sha256": "49e4c35b28c2de90c92f27e36daf94eb0fc4debf5039c97b40b6c5b8aec4e48d",
+      "bytes": 650
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "BEIArcticPush.u": "44d0f9f755e1e4ecf928d6140f139e5c0d20e09f322386831be145fdeb429150"
+  }
+}

@@ -1,0 +1,4 @@
+mods/**/*.uc -text
+mods/**/*.ini -text
+mods/**/*.int -text
+mods/**/*.XComMod -text

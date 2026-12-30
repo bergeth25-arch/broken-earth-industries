@@ -1,0 +1,44 @@
+[EX_Veil X2WeaponTemplate]
+FriendlyName="Darkclaw EX | Veil"
+FriendlyNamePlural="Darkclaw EX | Veil"
+AbilityDescName="Darkclaw EX | Veil"
+BriefSummary="A violet seam runs through overlapping black plates. The shot has a short, muted pulse."
+TacticalText="5-6 damage, 5 pierce, 1 shred. +5 aim, +25% crit chance, +4 critical damage. Noise radius 1. Firing can break concealment."
+
+[EX_Osprey X2WeaponTemplate]
+FriendlyName="Raptor EX | Osprey"
+FriendlyNamePlural="Raptor EX | Osprey"
+AbilityDescName="Raptor EX | Osprey"
+BriefSummary="Five exposed rings surround a luminous rail. The shroud softens the report to a low thrum."
+TacticalText="5-6 damage, 5 pierce, 1 shred. +10 aim, +15% crit chance, +2 critical damage. No negative pistol range modifiers. Noise radius 2. Firing can break concealment."
+
+[EX_Veil_Utility X2WeaponTemplate]
+FriendlyName="Darkclaw EX | Veil (Utility)"
+FriendlyNamePlural="Darkclaw EX | Veil (Utility)"
+AbilityDescName="Darkclaw EX | Veil (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. A violet seam runs through overlapping black plates. The shot has a short, muted pulse."
+TacticalText="5-6 damage, 5 pierce, 1 shred. +5 aim, +25% crit chance, +4 critical damage. Noise radius 1. Firing can break concealment."
+
+[EX_Veil_Drawn X2WeaponTemplate]
+FriendlyName="Darkclaw EX | Veil (Utility)"
+FriendlyNamePlural="Darkclaw EX | Veil (Utility)"
+AbilityDescName="Darkclaw EX | Veil (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. A violet seam runs through overlapping black plates. The shot has a short, muted pulse."
+TacticalText="5-6 damage, 5 pierce, 1 shred. +5 aim, +25% crit chance, +4 critical damage. Noise radius 1. Firing can break concealment."
+
+[EX_Osprey_Utility X2WeaponTemplate]
+FriendlyName="Raptor EX | Osprey (Utility)"
+FriendlyNamePlural="Raptor EX | Osprey (Utility)"
+AbilityDescName="Raptor EX | Osprey (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. Five exposed rings surround a luminous rail. The shroud softens the report to a low thrum."
+TacticalText="5-6 damage, 5 pierce, 1 shred. +10 aim, +15% crit chance, +2 critical damage. No negative pistol range modifiers. Noise radius 2. Firing can break concealment."
+
+[EX_Osprey_Drawn X2WeaponTemplate]
+FriendlyName="Raptor EX | Osprey (Utility)"
+FriendlyNamePlural="Raptor EX | Osprey (Utility)"
+AbilityDescName="Raptor EX | Osprey (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. Five exposed rings surround a luminous rail. The shroud softens the report to a low thrum."
+TacticalText="5-6 damage, 5 pierce, 1 shred. +10 aim, +15% crit chance, +2 critical damage. No negative pistol range modifiers. Noise radius 2. Firing can break concealment."
+
+[X2DownloadableContentInfo_EXTrio]
+strPairedSlotBusy="Another sidearm is already using this holster."

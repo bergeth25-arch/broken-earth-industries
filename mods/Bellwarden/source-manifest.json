@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "title": "The Bellwarden",
+  "mod": "Bellwarden",
+  "workshop_id": "3861849114",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 9,
+  "source_basis": "Latest source snapshot compiled successfully in an isolated headless WOTC SDK. The nine published class files and configuration match the staged compiler inputs.",
+  "files": {
+    "Bellwarden.XComMod": {
+      "sha256": "05e0aad6b009ce1f0fdab5f1499ccf4852c5dd2d5ca70de009121decc709d985",
+      "bytes": 176
+    },
+    "Config/XComAI.ini": {
+      "sha256": "4f6430a50df49b2191e68064b852be86e06ec280b90b494d8374783ce5fdda56",
+      "bytes": 4706
+    },
+    "Config/XComBellwarden.ini": {
+      "sha256": "f124fe8f12936309da61cea3836a68f57f7446ca56e963cceef5e4f493b280d5",
+      "bytes": 2346
+    },
+    "Config/XComEncounters.ini": {
+      "sha256": "e55e36a6e37be16513eaacdc9eab87278f6113dd6565a30f1d828fab02961c49",
+      "bytes": 222
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "aa408e885300c7ebfafdf04beda229bff2be936aa24e8be3b7ccc3e251d45535",
+      "bytes": 55
+    },
+    "Config/XComGame.ini": {
+      "sha256": "c1d51e7a8ee8b8fec64cfaa734423ac02aac357527f8b5185246601279eda861",
+      "bytes": 136
+    },
+    "Config/XComGameData.ini": {
+      "sha256": "9f93dc93692fa1f4aac2a2203a0173be1c323fdb3d719a4838d55a19cb73fc08",
+      "bytes": 137
+    },
+    "Config/XComGameData_SoldierSkills.ini": {
+      "sha256": "f2552adac4afde4b80439a6e464b636ef89c0f81f0829e147b2648cb7ed17abb",
+      "bytes": 274
+    },
+    "Localization/XComGame.int": {
+      "sha256": "47167fef9ddc30fcae5da9493897ece2264f4983195f239c6728ab7e81456e46",
+      "bytes": 3734
+    },
+    "README.md": {
+      "sha256": "7d916e114bddf8ab23139fd637c3d970e06c25bbbde6e0feb79833c4f7458ccd",
+      "bytes": 2393
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "9375d056773f835d385939ebd22e737959f6fc7560a0fd6e8e4054f966309bc5",
+      "bytes": 3844
+    },
+    "Src/Bellwarden/Classes/BWCfg.uc": {
+      "sha256": "e187ddbf865826fc866baca323710c22a5a7ead1f5a9c6150a543c59b5432264",
+      "bytes": 1678
+    },
+    "Src/Bellwarden/Classes/BWSquad.uc": {
+      "sha256": "5eb675396fbd3767e5679c2afd832df2368f43bc8f795949373ffc91ecd69b87",
+      "bytes": 10793
+    },
+    "Src/Bellwarden/Classes/X2Ability_Bellwarden.uc": {
+      "sha256": "4c512f61c9321186322889fa42e08c69cbf421e6159d04305e7103b244d35fef",
+      "bytes": 11144
+    },
+    "Src/Bellwarden/Classes/X2Character_Bellwarden.uc": {
+      "sha256": "2872dfe1ad291d1bb7e844b4d66f939d947e365a649190178f7e05bc2431bdad",
+      "bytes": 3147
+    },
+    "Src/Bellwarden/Classes/X2Condition_BWFracture.uc": {
+      "sha256": "54b49cad45d6feaad09f5b94b7a28bf1dedacc9f441173a780ceb8ca44f4f65e",
+      "bytes": 251
+    },
+    "Src/Bellwarden/Classes/X2DownloadableContentInfo_Bellwarden.uc": {
+      "sha256": "879cc403c6ed28726a618d24f35aa35a058be579bf43f6c001029cbe6e1d1c9d",
+      "bytes": 1184
+    },
+    "Src/Bellwarden/Classes/X2Effect_BWPlate.uc": {
+      "sha256": "07fa77673d5e681b38ede4b4b866bab91ac2ec0da1bcf7b75389034e766c6f59",
+      "bytes": 1429
+    },
+    "Src/Bellwarden/Classes/X2Item_Bellwarden.uc": {
+      "sha256": "254447b372715f6ad331dd5f0a20cc773c9558a4dc02d55067c52ce4a52f310f",
+      "bytes": 1684
+    },
+    "Src/Bellwarden/Classes/X2SitRep_BWLastToll.uc": {
+      "sha256": "dd94d4b93a30f6146638a37eea3f8bffa4e21de8d19df153a4dda74d0c04e4b8",
+      "bytes": 2010
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": true,
+    "compiled_classes": 9,
+    "compiler_errors": 0,
+    "compiler_warnings": 17,
+    "compiled_script_sha256": "b1c666c4936fc686409cd8e61ff2a0cc0cc375c65c0c5431dc0cd6dd07793903",
+    "unchanged_public_content": true,
+    "steam_status": "Prepared for upload after this GitHub source snapshot is published"
+  }
+}

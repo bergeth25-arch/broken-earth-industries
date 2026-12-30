@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "title": "Raptor EX",
+  "mod": "EXMerlin",
+  "workshop_id": "3861829199",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 2,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "Config/XComEngine.ini": {
+      "sha256": "d6b201531a1e6be13215134abadaca6b943f835eb204014a345ace182028b0b0",
+      "bytes": 54
+    },
+    "Config/XComGame.ini": {
+      "sha256": "5fc2258b02f028ab48525d8ee72982eb606cf90441a23154a57d3649f4ca4a70",
+      "bytes": 165
+    },
+    "EXMerlin.XComMod": {
+      "sha256": "645deade1d1a892c06a197edd957999c34e27aede9a9297cf3855a0ddb60e260",
+      "bytes": 235
+    },
+    "Localization/XComGame.int": {
+      "sha256": "b6e0645931517f55ca51d42ce5e7a772df5a1ab3c93710a902bcb50e9c48f903",
+      "bytes": 4132
+    },
+    "README.md": {
+      "sha256": "8015413c57b0d55ec301f5e416c78e1ba54890f81bfcff37cf63a0be1c4a54a4",
+      "bytes": 1612
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "90f35d661db9312435b24abd30041124c549a2566e7ba2caf2c1f960f8595e19",
+      "bytes": 2530
+    },
+    "Src/EXMerlin/Classes/X2DownloadableContentInfo_EXMerlin.uc": {
+      "sha256": "191c00c23753a2fb7df8a960915736c5290339b56459ca5555f8ce5c9ccceb1b",
+      "bytes": 2335
+    },
+    "Src/EXMerlin/Classes/X2Item_EXMerlin.uc": {
+      "sha256": "f69a9f0111d1adce327e2972ddd2889944cc1914da785b2239c3c992e471440a",
+      "bytes": 3210
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "EXMerlin.u": "fc1563f81fdd8b63e1f0035c0e48277f992dfec1be5261d888736a1a2fab0b5f"
+  }
+}

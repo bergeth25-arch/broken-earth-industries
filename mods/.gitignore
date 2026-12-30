@@ -1,0 +1,9 @@
+*.u
+*.upk
+*.umap
+*.tfc
+*.dll
+*.exe
+*.log
+*.bak*
+__pycache__/

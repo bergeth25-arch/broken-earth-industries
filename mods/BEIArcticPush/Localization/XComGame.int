@@ -1,0 +1,6 @@
+[ZZ_ArcticPush X2AbilityTemplate]
+LocFriendlyName="Arctic Push"
+LocLongDescription="Unleash a psionic shockwave of killing cold. Every enemy caught in the blast is frozen solid for 6 turns: no actions, no movement, no dodge."
+LocHelpText="Every enemy in the blast is frozen for 6 turns."
+LocFlyOverText="Arctic Push"
+LocPromotionPopupText="<Bullet/> Freezes every enemy in a large radius around the soldier for 6 turns.<br/><Bullet/> Uses the Frost Bomb freeze: frozen units cannot act or move and lose dodge.<br/><Bullet/> 5 turn cooldown.<br/>"

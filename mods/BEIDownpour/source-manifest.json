@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "title": "Downpour",
+  "mod": "BEIDownpour",
+  "workshop_id": "3863096308",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 6,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "BEIDownpour.XComMod": {
+      "sha256": "9e67be98b6054b2febda150f9b56418da1c5d6fda275c136bf6e69a8bc1aa840",
+      "bytes": 277
+    },
+    "Config/XComBEIDownpourDressing.ini": {
+      "sha256": "7e41c7849e5fadcd2f6a78733d45559a98d7300a1ddca1da7f0f90d763a46e05",
+      "bytes": 705492
+    },
+    "Config/XComBEIDownpourLooks.ini": {
+      "sha256": "281a4b6328d2b145707633c81d869921894ad0a7a0b761ccad7ea8d3e308f4a0",
+      "bytes": 814
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "e57fe28e0afb3c7b0f05c86c927d465c15643a2c5878cc62e3203c715527f10d",
+      "bytes": 57
+    },
+    "Config/XComGame.ini": {
+      "sha256": "24e933eef41e6abf2d8b9cabfcf193acd1cb6f3d1cb3dfeed7045f1912d102c8",
+      "bytes": 954
+    },
+    "Config/XComMaps.ini": {
+      "sha256": "3f2c37b2c4daba7f2ac870aa3cc43c808146ca17c38290a2dccd12a6524ca7b4",
+      "bytes": 359
+    },
+    "Config/XComParcels.ini": {
+      "sha256": "904a4037e17fc1016520ef69486177bf1ae4cf7a1b34d6877a7f47f242da06da",
+      "bytes": 4728
+    },
+    "Config/XComPlots.ini": {
+      "sha256": "bbd13c282f4d47aa8da342c96a88142c073357dfde38f3a2fb4d63bef4796b58",
+      "bytes": 1265
+    },
+    "README.md": {
+      "sha256": "05427aad7041965395282dcff0832cd79a8626814740fb7d4dad72d0d4318a7c",
+      "bytes": 1567
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "6d0e5caa28974489b26661695947cb179604a6bb5068e84e5d022abb37e922eb",
+      "bytes": 1314
+    },
+    "Src/BEIDownpour/Classes/BEIDownpourDressing.uc": {
+      "sha256": "b32a59c612578015a77fb5044f8edef83bf83c3ea96a5319afaef422a265fe52",
+      "bytes": 20575
+    },
+    "Src/BEIDownpour/Classes/BEIDownpourDressing_UISL.uc": {
+      "sha256": "903ba5ad1aada6aee173a16dd93b36960b897a42b73eb6e561e26b5ed48b00db",
+      "bytes": 364
+    },
+    "Src/BEIDownpour/Classes/BEIDownpourLook.uc": {
+      "sha256": "efc415aff361a531c4141d0f906ddeb8248887ecc60621d95c8345d40dfc26de",
+      "bytes": 24266
+    },
+    "Src/BEIDownpour/Classes/BEIDownpourRoof.uc": {
+      "sha256": "f6add1cf64bd73841d17f5cd71724530176dd49ce328907b37b41f5e86a40f5c",
+      "bytes": 7775
+    },
+    "Src/BEIDownpour/Classes/UISL_BEIDownpourLook.uc": {
+      "sha256": "9392badaa6d4663f785b0db8128bfa56d45091be15872b33779de61619482276",
+      "bytes": 2340
+    },
+    "Src/BEIDownpour/Classes/X2DownloadableContentInfo_BEIDownpour.uc": {
+      "sha256": "a9cbd8eb7ef90449ebe1cb5f79bf33540f13f69b2d9421926bc7d43153e91a14",
+      "bytes": 13060
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "BEIDownpour.u": "012a7e2d18b39c1ac2ed32cb406735d5a8faea642ce442b09de1de8eda31913c"
+  }
+}

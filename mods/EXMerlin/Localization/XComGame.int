@@ -1,0 +1,65 @@
+[EX_Sable X2WeaponTemplate]
+FriendlyName="Raptor EX | Sable"
+FriendlyNamePlural="Raptor EX | Sable"
+AbilityDescName="Raptor EX | Sable"
+BriefSummary="An open grip and a low, uninterrupted sight line. Fires with the sharp report of the Darkclaw."
+TacticalText="5-6 damage. Critical specialist. +5 aim, +25% critical chance, +3 critical damage, 5 pierce, 1 shred."
+
+[EX_Frost X2WeaponTemplate]
+FriendlyName="Raptor EX | Frost"
+FriendlyNamePlural="Raptor EX | Frost"
+AbilityDescName="Raptor EX | Frost"
+BriefSummary="A short blue rail beneath a raised sight. Fires with the full report of the Raptor sniper rifle."
+TacticalText="5-6 damage. Precision sight. +15 aim, +15% critical chance, +2 critical damage, 5 pierce, 1 shred."
+
+[EX_Merlin X2WeaponTemplate]
+FriendlyName="Raptor EX | Merlin"
+FriendlyNamePlural="Raptor EX | Merlin"
+AbilityDescName="Raptor EX | Merlin"
+BriefSummary="A bronze chamber, long sight and closed grip frame the violet rail. Fires with the full report of the Raptor sniper rifle."
+TacticalText="5-6 damage. Armor breaker. +5 aim, +15% critical chance, +2 critical damage, 5 pierce, 2 shred."
+
+[EX_Sable_Utility X2WeaponTemplate]
+FriendlyName="Raptor EX | Sable (Utility)"
+FriendlyNamePlural="Raptor EX | Sable (Utility)"
+AbilityDescName="Raptor EX | Sable (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. An open grip and a low, uninterrupted sight line. Fires with the sharp report of the Darkclaw."
+TacticalText="5-6 damage. Critical specialist. +5 aim, +25% critical chance, +3 critical damage, 5 pierce, 1 shred."
+
+[EX_Sable_Drawn X2WeaponTemplate]
+FriendlyName="Raptor EX | Sable (Utility)"
+FriendlyNamePlural="Raptor EX | Sable (Utility)"
+AbilityDescName="Raptor EX | Sable (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. An open grip and a low, uninterrupted sight line. Fires with the sharp report of the Darkclaw."
+TacticalText="5-6 damage. Critical specialist. +5 aim, +25% critical chance, +3 critical damage, 5 pierce, 1 shred."
+
+[EX_Frost_Utility X2WeaponTemplate]
+FriendlyName="Raptor EX | Frost (Utility)"
+FriendlyNamePlural="Raptor EX | Frost (Utility)"
+AbilityDescName="Raptor EX | Frost (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. A short blue rail beneath a raised sight. Fires with the full report of the Raptor sniper rifle."
+TacticalText="5-6 damage. Precision sight. +15 aim, +15% critical chance, +2 critical damage, 5 pierce, 1 shred."
+
+[EX_Frost_Drawn X2WeaponTemplate]
+FriendlyName="Raptor EX | Frost (Utility)"
+FriendlyNamePlural="Raptor EX | Frost (Utility)"
+AbilityDescName="Raptor EX | Frost (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. A short blue rail beneath a raised sight. Fires with the full report of the Raptor sniper rifle."
+TacticalText="5-6 damage. Precision sight. +15 aim, +15% critical chance, +2 critical damage, 5 pierce, 1 shred."
+
+[EX_Merlin_Utility X2WeaponTemplate]
+FriendlyName="Raptor EX | Merlin (Utility)"
+FriendlyNamePlural="Raptor EX | Merlin (Utility)"
+AbilityDescName="Raptor EX | Merlin (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. A bronze chamber, long sight and closed grip frame the violet rail. Fires with the full report of the Raptor sniper rifle."
+TacticalText="5-6 damage. Armor breaker. +5 aim, +15% critical chance, +2 critical damage, 5 pierce, 2 shred."
+
+[EX_Merlin_Drawn X2WeaponTemplate]
+FriendlyName="Raptor EX | Merlin (Utility)"
+FriendlyNamePlural="Raptor EX | Merlin (Utility)"
+AbilityDescName="Raptor EX | Merlin (Utility)"
+BriefSummary="Uses one utility slot and leaves your secondary weapon equipped. A bronze chamber, long sight and closed grip frame the violet rail. Fires with the full report of the Raptor sniper rifle."
+TacticalText="5-6 damage. Armor breaker. +5 aim, +15% critical chance, +2 critical damage, 5 pierce, 2 shred."
+
+[X2DownloadableContentInfo_EXMerlin]
+strPairedSlotBusy="Another sidearm is already using this holster."

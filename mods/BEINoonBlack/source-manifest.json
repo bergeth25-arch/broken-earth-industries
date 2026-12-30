@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "title": "Noon Went Black",
+  "mod": "BEINoonBlack",
+  "workshop_id": "3861903234",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 3,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "BEINoonBlack.XComMod": {
+      "sha256": "e5cba4535434e977de539f905750742f3bb1a160b1bb8de420d388a9929f94d6",
+      "bytes": 286
+    },
+    "Config/XComBEINoonBlackDressing.ini": {
+      "sha256": "d02a32513050f80480e1ed26964cced8260afd8248c48c5ffef161e0d33d12f3",
+      "bytes": 204336
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "e03b22c0d710c4d423c08569867a5b176269c1c82d11f53bc3b92c07dc7d0b5b",
+      "bytes": 58
+    },
+    "Config/XComGame.ini": {
+      "sha256": "64e2a8c2f8309c5a14f49a04f7aaca232ae525f6d0aad5c89bc07e303216eb63",
+      "bytes": 1252
+    },
+    "Config/XComMaps.ini": {
+      "sha256": "604a0934ef8a9e7aaad9bb0190f4f89d5d59713d114991807cdbd87443c7cb6b",
+      "bytes": 331
+    },
+    "Config/XComParcels.ini": {
+      "sha256": "fa29a377b1a5c5d7b3ba6c72fcff50e317353f7b00cb579cfd6c616115122e96",
+      "bytes": 5076
+    },
+    "Config/XComPlots.ini": {
+      "sha256": "e9b4e71c1f5b9a46ac50edcd46fb0236bfb9f0ad82fe29a1323e3f2c808a3be4",
+      "bytes": 1170
+    },
+    "README.md": {
+      "sha256": "2b37eb664cace9cecf36da96ca6730aab117c4ae946856ad25553fc320a1ae6b",
+      "bytes": 1563
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "1de5a9b6013bb99deae91ac326c24f5c36daeb2aa71319168ead5867ff92930e",
+      "bytes": 4853
+    },
+    "Src/BEINoonBlack/Classes/BEINoonBlackDressing.uc": {
+      "sha256": "3db5145bfb44a90c05aeb0f5f08e5d9fb198e757031e94c6037bbbf74f934053",
+      "bytes": 16254
+    },
+    "Src/BEINoonBlack/Classes/BEINoonBlackDressing_UISL.uc": {
+      "sha256": "18d60c1afa2f59dad2f8448b18ebc63c7f86c636b0c0ee96d9dba2a65cd88968",
+      "bytes": 368
+    },
+    "Src/BEINoonBlack/Classes/X2DownloadableContentInfo_BEINoonBlack.uc": {
+      "sha256": "d3b522a64836b8b3c7b373232d73788ce2987d94f7fe77f22a04c71fa46e1769",
+      "bytes": 11765
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "BEINoonBlack.u": "0d972c6c0e4d1a3517cb274a8673cca84decd974325b87ef387ece5327b36d30"
+  }
+}

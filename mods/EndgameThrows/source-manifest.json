@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "title": "Mjolnir & Stormbreaker",
+  "mod": "EndgameThrows",
+  "workshop_id": "3861849279",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 10,
+  "source_basis": "Source bytes and released script hash match the retained version 1.3 verification record.",
+  "files": {
+    "Config/XComEngine.ini": {
+      "sha256": "2bd17a6fd8bd59cf5432eded84ca1d2f5427beb0a430bec8480d6f357c1bf531",
+      "bytes": 58
+    },
+    "Config/XComGame.ini": {
+      "sha256": "7c244526cb160259b024c856b44d8def9cc7ef74a283b0574457165536c43c23",
+      "bytes": 87
+    },
+    "EndgameThrows.XComMod": {
+      "sha256": "3036cc2cf1d552e114afa75b921077f1573e62c8f35d4cd0f4b53be841078976",
+      "bytes": 179
+    },
+    "Localization/XComGame.int": {
+      "sha256": "4800ecb6c1876b55fd360a15d5298dbe0601eb68641aaec49e5acdf8cc9a42f2",
+      "bytes": 3186
+    },
+    "README.md": {
+      "sha256": "60dc2dd446b2c2745f5890e4e4aa68b058839264e45ad12c3bba681898218a7a",
+      "bytes": 1628
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "7d5fd1742d8e3f461d4342413aa28014378129d8d8413e9c3931b6f18e761842",
+      "bytes": 3315
+    },
+    "Src/EndgameThrows/Classes/EGTPickupLightning.uc": {
+      "sha256": "1b41a8b763d8470c3a07b44ce3e2571bc3b1e6a5240043c42761cab1efa88e68",
+      "bytes": 3469
+    },
+    "Src/EndgameThrows/Classes/EGTWeaponActor.uc": {
+      "sha256": "5dbf2b53f11ed4c90b12f4776482ae2f102efdaf8db3d83973da599b3987a2d2",
+      "bytes": 7442
+    },
+    "Src/EndgameThrows/Classes/X2Ability_EGT.uc": {
+      "sha256": "befa7c740aad050eda8b88d9196d6d667d693be7babfddf75433ec9a2a339aa5",
+      "bytes": 8300
+    },
+    "Src/EndgameThrows/Classes/X2Action_EGTRecover.uc": {
+      "sha256": "6ac75e59371a3b2b1afdea3e565fdf02304c43ceba10a24abedad421dd5d08f0",
+      "bytes": 1717
+    },
+    "Src/EndgameThrows/Classes/X2Action_EGTThrow.uc": {
+      "sha256": "47d4acfa3ef77e7fb180cbe1e76932be62990338ca756c652858539966a91762",
+      "bytes": 10290
+    },
+    "Src/EndgameThrows/Classes/X2Condition_EGTLanding.uc": {
+      "sha256": "af5b93412c5b643696bbdcaf936c87e7d05ad917375c7253927ca492714f4bdd",
+      "bytes": 489
+    },
+    "Src/EndgameThrows/Classes/X2Condition_EGTPickup.uc": {
+      "sha256": "00fefccbdb37d4f0d7982324d694f23307b82d30f53a5970c9e69d46d56dd3e9",
+      "bytes": 300
+    },
+    "Src/EndgameThrows/Classes/X2Condition_EGTReady.uc": {
+      "sha256": "118cfecf62d4e3c3ea01e59e9a7e9e8c2e7e641bb22bb2ae47291851795553ac",
+      "bytes": 938
+    },
+    "Src/EndgameThrows/Classes/X2DownloadableContentInfo_EndgameThrows.uc": {
+      "sha256": "3239cb21c8fc00c262743c7fc2896613bad1f43e337a1e7c623ccff8541f0ba9",
+      "bytes": 3956
+    },
+    "Src/EndgameThrows/Classes/XComGameState_EGTDrop.uc": {
+      "sha256": "fdf5d8a334209d95305758c8ec3f67976bd0e6f301f4044ba4d925eff57ed88e",
+      "bytes": 5302
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "EndgameThrows.u": "0158f8cb34c7ae1e09b477719f4d8f87e98da8ded8fe646a6d477782d678fd28"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "title": "Raptor Field Refits",
+  "mod": "WarRaptors",
+  "workshop_id": "3861829019",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 3,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "Config/XComEngine.ini": {
+      "sha256": "4b113d7b9a6bc23ca00d41accb6cba3ed669813a6e89df806685018e912e13d2",
+      "bytes": 56
+    },
+    "Config/XComGame.ini": {
+      "sha256": "f11ebad23343c8d1f67d514a54f1eabbb61fd7a1b5f12abfdf596c9227fffd91",
+      "bytes": 79
+    },
+    "Localization/XComGame.int": {
+      "sha256": "9778bb54845c26d49aac91947a4d3ed5a349a1821c5dd0e5e478ebd897ca5dc0",
+      "bytes": 956
+    },
+    "README.md": {
+      "sha256": "15f42e34cdeda374c1f5a6a3d2df69cf1368a534d4932a74de51f9f9320821cf",
+      "bytes": 1620
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "6aafe2b4819cf5e282c84e388a4b1e8f711d47d333f86f5ceee2b357ca12b118",
+      "bytes": 2234
+    },
+    "Src/WarRaptors/Classes/WRChargedRifle.uc": {
+      "sha256": "6df9cb2e4e0ab5e0354c0bb7eebcf05f91507acd2cc3354b0a93e7bb981ac430",
+      "bytes": 1780
+    },
+    "Src/WarRaptors/Classes/X2DownloadableContentInfo_WarRaptors.uc": {
+      "sha256": "c1e9cf02c0f188088e0277ca24c2916be656d95649983224cb2ce5de54234b2b",
+      "bytes": 79
+    },
+    "Src/WarRaptors/Classes/X2Item_WarRaptors.uc": {
+      "sha256": "79abd3fff2d3797e98b925b91f7483a1ad5925c681042e63f04896f5578b4abe",
+      "bytes": 1873
+    },
+    "WarRaptors.XComMod": {
+      "sha256": "d7f9b7685cbec87805c8d6169c381d3fd2e8dfd007317f9aa9989ca9cca5f6c8",
+      "bytes": 195
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "WarRaptors.u": "18e09dc30dd720277ea6f34eda1f660948b476fcd2cdc9891efc5e47cd185273"
+  }
+}

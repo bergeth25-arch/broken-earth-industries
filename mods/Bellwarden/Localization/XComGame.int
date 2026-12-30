@@ -1,0 +1,58 @@
+[BW_Bellwarden X2CharacterTemplate]
+strCharacterName="The Bellwarden"
+strCharacterDescription="ADVENT seals a dying priest into the cathedral harness. Each heartbeat tolls a name. When the armor breaks, the bells ring faster. Separate marked troops and break sight before Requiem."
+
+[BW_DeathKnell X2WeaponTemplate]
+FriendlyName="Death Knell"
+BriefSummary="A six-round magnetic rifle. Its fluted rails resonate with the Cantor. Pierces two armor and shreds two on a hit."
+
+[BW_Cantor X2WeaponTemplate]
+FriendlyName="Cantor"
+BriefSummary="A forked psionic amplifier that turns a living nervous system into a second transmitter."
+
+[BW_CathedralPlate X2AbilityTemplate]
+LocFriendlyName="Cathedral Plate"
+LocFlyOverText="Cathedral Plate"
+LocHelpText="At half health or zero armor, ordinary turns gain a third action."
+LocLongDescription="The harness carries five armor. At half health or less, or with all armor shredded, rifle attacks gain 2 damage and a full two-action turn becomes three. Sustain can save this priest from a lethal blow once. Like an Alien Ruler, he acts after every soldier action once revealed, and his mind cannot be touched."
+LocPromotionPopupText="At half health or zero armor, ordinary turns gain a third action."
+
+[BW_Toll X2AbilityTemplate]
+LocFriendlyName="First Toll"
+LocFlyOverText="First Toll"
+LocHelpText="Fire Death Knell without ending the turn."
+LocLongDescription="One shot, one round, one action. The Bellwarden favors wounded soldiers and can cast a verse or fire again afterward."
+LocPromotionPopupText="Fire Death Knell without ending the turn."
+
+[BW_Dirge X2AbilityTemplate]
+LocFriendlyName="The Living Bell"
+LocFlyOverText="The Living Bell"
+LocHelpText="Marked! Break sight and move more than 6 meters from allies."
+LocLongDescription="Takes 4 psionic damage and loses 15 Defense. If the Bellwarden can see this target next turn, Requiem can strike them and nearby allies. Move away from the squad and break line of sight."
+LocPromotionPopupText="Marked! Break sight and move more than 6 meters from allies."
+
+[BW_Requiem X2AbilityTemplate]
+LocFriendlyName="Requiem"
+LocFlyOverText="Requiem"
+LocHelpText="Detonate the mark for 9 damage and hit nearby hostiles for 7."
+LocLongDescription="Consumes the Living Bell. The marked target takes 9 psionic damage. Other hostile organic units within 6 meters take 7, even through cover. Armor does not protect them."
+LocPromotionPopupText="Detonate the mark for 9 damage and hit nearby hostiles for 7."
+
+[BW_Absolution X2AbilityTemplate]
+LocFriendlyName="Stolen Breath"
+LocFlyOverText="Stolen Breath"
+LocHelpText="Deal 6 psionic damage and recover up to 6 HP."
+LocLongDescription="When the harness is exposed or the Bellwarden is at half health, it can drain a visible organic enemy. Costs one action. Does not repair armor."
+LocPromotionPopupText="Deal 6 psionic damage and recover up to 6 HP."
+
+
+[BW_CallChoir X2AbilityTemplate]
+LocFriendlyName="Call the Choir"
+LocFlyOverText="Call the Choir"
+LocHelpText="Open a psi gate. Two priests and a shieldbearer arrive next turn."
+LocLongDescription="Free action, once per mission. A psi gate opens beside the Bellwarden and his choir steps through on the next alien turn: two ADVENT Priests and a Shieldbearer."
+LocPromotionPopupText="Open a psi gate. Two priests and a shieldbearer arrive next turn."
+
+[SitRep_BW_LastToll X2SitRepTemplate]
+FriendlyName="Bellwarden: The Last Toll"
+Description="The Bellwarden leads an ADVENT escort in the area. He acts after every soldier action and can call his choir. If he marks a soldier, break his line of sight and move that soldier more than six meters from the squad. Stripping his armor makes him faster."

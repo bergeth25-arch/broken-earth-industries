@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "title": "Wraith EX",
+  "mod": "EXTrio",
+  "workshop_id": "3861831549",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 4,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "Config/XComEngine.ini": {
+      "sha256": "dc45297c6453b836e1bb789a2287d43adf5858d8624594c944c0b6acc92afcb7",
+      "bytes": 52
+    },
+    "Config/XComGame.ini": {
+      "sha256": "0815073cf93b5cfc2ef6a351552496971bcefbd148bbec347f2192dc56fc3bb2",
+      "bytes": 157
+    },
+    "EXTrio.XComMod": {
+      "sha256": "eac0c9998b5fbe8f7543d48d585929e1027672ecf142e9d3a705a60593850e5f",
+      "bytes": 241
+    },
+    "Localization/XComGame.int": {
+      "sha256": "d192fba09b06bdd0d86d9d9e05adebebebf7ac238c891f8925b2720518832180",
+      "bytes": 2960
+    },
+    "README.md": {
+      "sha256": "2bd79fc16d0a1416028ed6d15c4df78dbeb9bc5f44ed458053ee0901f6b5f2c0",
+      "bytes": 1602
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "60d1ec1e3bae1feb21c57d199b11b3a8bd695ccb40e8969d37a4a61d376ed0f6",
+      "bytes": 2627
+    },
+    "Src/EXTrio/Classes/EXShotListener.uc": {
+      "sha256": "5c53a3d220c5db16708714e808c2d14c4d314d4f4aac13cf69447903664b35bf",
+      "bytes": 1176
+    },
+    "Src/EXTrio/Classes/X2DownloadableContentInfo_EXTrio.uc": {
+      "sha256": "3e697f6934bfde17fe687651348e4048e9b5067652aba7319544c7e1bfb36c68",
+      "bytes": 2268
+    },
+    "Src/EXTrio/Classes/X2EventListener_EXTrio.uc": {
+      "sha256": "90a98626baefe549f0df5e56832ccccc47b1a3229b55cab9658884bcfe4b9f8c",
+      "bytes": 295
+    },
+    "Src/EXTrio/Classes/X2Item_EXTrio.uc": {
+      "sha256": "b13cfaef25b5c51e47d3ca529429a72f8d6f2f03af7c2965c3ca2b598ff2ae66",
+      "bytes": 3285
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "EXTrio.u": "356e8b3f4dd6e8f10167fab27046256e16daa0326f8dacdf6e970165cd8441fa"
+  }
+}

@@ -1,0 +1,1 @@
+class X2DownloadableContentInfo_DarklanceRebuilt extends X2DownloadableContentInfo;

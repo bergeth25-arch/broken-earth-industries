@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "title": "Leviathan",
+  "mod": "BEILeviathan",
+  "workshop_id": "3861888535",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 5,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "BEILeviathan.XComMod": {
+      "sha256": "55ef70e5dff8b6942157d0c6e06abaa196bcf5375ad158f7ce3b4f6d714bee8c",
+      "bytes": 259
+    },
+    "Config/XComBEILeviathanDressing.ini": {
+      "sha256": "9f17cf51ae6194e4c8f4576adb4493289489ab1e3652fed819a6326aae27c33d",
+      "bytes": 243231
+    },
+    "Config/XComBEILeviathanLooks.ini": {
+      "sha256": "d1fc420677df113c53124fdf7069e54f746763d48b94f5224221b52620930cfc",
+      "bytes": 589
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "b3912b6a95876874a737e699aec369a324e130fa7c024f2e38a31ef768f635b1",
+      "bytes": 58
+    },
+    "Config/XComGame.ini": {
+      "sha256": "332d33aed0e4b1313594ba7b199053d8eef983aefdbc83f0a0bc92b5109883e5",
+      "bytes": 877
+    },
+    "Config/XComMaps.ini": {
+      "sha256": "d428543d64433ba6d7873ccb4c1d5742ae69d6c79377889e1201323bb601dcb7",
+      "bytes": 329
+    },
+    "Config/XComParcels.ini": {
+      "sha256": "112c353aeb79d188d2373b331fa5a55cec954eabdcd509e20770bed8a6288da2",
+      "bytes": 6769
+    },
+    "Config/XComPlots.ini": {
+      "sha256": "bb2cfb8096fef9d69d44ab5d16e869219c25251bd617a6990ca5613009382f85",
+      "bytes": 1193
+    },
+    "README.md": {
+      "sha256": "82168f300d41d07af331d9fca281ebd3fbf0e76e533e8dce4b3efea81af36a1d",
+      "bytes": 1567
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "6287d5828bd902626f118241c7144b8cbf05b3a188cbae05ab19bd28d3b41094",
+      "bytes": 3768
+    },
+    "Src/BEILeviathan/Classes/BEILeviathanDressing.uc": {
+      "sha256": "82dca9084111131d534e305af4fd1d75ff0074b8941f19b957e2e7022b7ef6a0",
+      "bytes": 16254
+    },
+    "Src/BEILeviathan/Classes/BEILeviathanDressing_UISL.uc": {
+      "sha256": "bba60ebe9c44682ce95f4bf14cb76e5842a501ebb7520352141eeb595c8f9874",
+      "bytes": 368
+    },
+    "Src/BEILeviathan/Classes/BEILeviathanLook.uc": {
+      "sha256": "0533214074f589f22a7dd78d44740f4261a36a9af68e930650b414183628facd",
+      "bytes": 64827
+    },
+    "Src/BEILeviathan/Classes/BEILeviathanLook_UISL.uc": {
+      "sha256": "59aa336c74ebe9e6fc37e5eec39d30885cb0fda3617b13acb0257421b22639d0",
+      "bytes": 5976
+    },
+    "Src/BEILeviathan/Classes/X2DownloadableContentInfo_BEILeviathan.uc": {
+      "sha256": "aeec0428c0b265cff258d10fa906aca45d4371146b3b09237271e3e42f3a6c98",
+      "bytes": 11765
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "BEILeviathan.u": "9a913578c4c5c026b63bf41c8ea087fe72926d33eb051d6dd13f1d430a03b44d"
+  }
+}

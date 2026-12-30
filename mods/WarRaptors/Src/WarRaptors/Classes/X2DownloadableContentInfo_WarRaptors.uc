@@ -1,0 +1,1 @@
+class X2DownloadableContentInfo_WarRaptors extends X2DownloadableContentInfo;

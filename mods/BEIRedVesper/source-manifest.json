@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "title": "Red Vesper",
+  "mod": "BEIRedVesper",
+  "workshop_id": "3861875137",
+  "snapshot": "2026-12-30",
+  "content_type": "source-only",
+  "classes": 3,
+  "source_basis": "Source bytes match the recorded compiler inputs and the selected release script hash.",
+  "files": {
+    "BEIRedVesper.XComMod": {
+      "sha256": "c8571c4bc82c695a63de1d531f398e52e27ecfefa67c6bfadb04c1828158d82b",
+      "bytes": 273
+    },
+    "Config/XComEngine.ini": {
+      "sha256": "898cf78d75d014c68994ef3681ff41bcf56d0321215a5e3b788f3ffb07802d38",
+      "bytes": 58
+    },
+    "Config/XComGame.ini": {
+      "sha256": "e517589df1c75966b5074e92f0e639dd580a2bbe58278f12b06b53d20125548c",
+      "bytes": 85
+    },
+    "Localization/XComGame.int": {
+      "sha256": "6951c3c80c920164a63eb62b2d9bc8c8847bfe0a5014120fea30fbbfe2e9826b",
+      "bytes": 1258
+    },
+    "README.md": {
+      "sha256": "39f02caab1e7b00e21617f3bcaa5330f0c249d32e73d29a7a6e9d277b1d259c8",
+      "bytes": 1615
+    },
+    "RELEASE-NOTES.md": {
+      "sha256": "4d6a63f9728fe6f7a6f76139615b4269ee532bcc809d37c3a3389d08444219e4",
+      "bytes": 3173
+    },
+    "Src/BEIRedVesper/Classes/X2Ability_BEIRedVesper.uc": {
+      "sha256": "ed4c65375dbc927c0311db1d27902225930dff2489387d0d57e718d05b98febb",
+      "bytes": 2817
+    },
+    "Src/BEIRedVesper/Classes/X2DownloadableContentInfo_BEIRedVesper.uc": {
+      "sha256": "05730cdd6d7e6d7424fd8936b6f8a4c0f7c8fb8bbb2956b56f882ebe6fe56e52",
+      "bytes": 81
+    },
+    "Src/BEIRedVesper/Classes/X2Item_BEIRedVesper.uc": {
+      "sha256": "866b18ea10b24625b2ba7c9d841c12fcecb111190cfcd3c47170f4fcce340865",
+      "bytes": 2859
+    }
+  },
+  "omitted": [
+    "compiled UnrealScript packages",
+    "binary maps, meshes, textures, audio and shader caches",
+    "game/SDK sources and binaries",
+    "private tools, logs, saves and credentials"
+  ],
+  "validation": {
+    "source_bytes_checked": true,
+    "new_gameplay_test": false,
+    "bellwarden_update": false
+  },
+  "release_script_sha256": {
+    "BEIRedVesper.u": "fdc87218b18771023384b40adced17477c992826bcd5ff601735925315a73627"
+  }
+}
