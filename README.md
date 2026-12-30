@@ -4,6 +4,28 @@
 
 [Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [War_Daddy on Instagram](https://www.instagram.com/edb_nyc/)
 
+## NIGHT WATCH
+
+**December 30, 2026 · 9 PM EST** · Broken Earth Industries
+
+[![The Avenger from above, with the Skyranger on the left and command globe on the right.](night-watch/01-Avenger.png)](night-watch/01-Avenger.png)
+
+Find the Skyranger on the left. Now find the bunks. How many turns would it take your best soldier to get there?
+
+<a href="night-watch/02-Night-Watch.png"><img src="night-watch/02-Night-Watch.png" alt="Three soldiers cover the approaches to the bunks." width="32%"></a>
+<a href="night-watch/03-Return-Fire.png"><img src="night-watch/03-Return-Fire.png" alt="A defender fires a pistol at an ADVENT Priest in the passage." width="32%"></a>
+<a href="night-watch/04-Impact.png"><img src="night-watch/04-Impact.png" alt="The hit throws the Priest back in a burst of sparks. The damage counter reads eight." width="32%"></a>
+
+The Avenger has been boarded. Fight inside the ship in a new **Avenger Defense mission and map for XCOM 2: War of the Chosen**.
+
+[Watch the launch trailer](https://youtu.be/c3M_27369Cs) · [See the gameplay](https://youtu.be/3a-0iB8O6Pw) · [Full gallery](https://bergeth25-arch.github.io/broken-earth-industries/#night-watch)
+
+*Four in-game test captures. The trailer includes AI-assisted animation and flashing lights. The gameplay clip has added sound.*
+
+[Steam Workshop](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Join the discussion on Reddit](https://www.reddit.com/r/xcom2mods/comments/1yx4pa4/night_watch_wotc_the_avenger_has_been_boarded/)
+
+— War-Daddy
+
 ## [The Broken · Coming soon](https://www.youtube.com/watch?v=TKSUvqNtiw8)
 
 At Polina Guseva’s funeral, Richard Thompson stood at attention in the rain while they handed her mother the flag.

@@ -61,9 +61,35 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 #the-broken .broken-story p:nth-last-child(2){color:#f4f2e9;font:italic 1.45rem Georgia,serif}
 #the-broken .broken-film p,#the-broken small{font-size:14px;color:var(--muted)}
 @media(max-width:880px){#the-broken{grid-template-columns:1fr}#the-broken .broken-story{grid-row:1}}
+
+#night-watch .nw-date{color:var(--ice);font-weight:700}
+#night-watch .nw-grid,#night-watch .nw-screen{display:grid;gap:clamp(8px,1vw,16px);margin-top:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#night-watch img,#night-watch iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--edge);background:#03090d}
+#night-watch .nw-screen{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:30px}
+#night-watch .nw-screen a{display:inline-block;margin-top:8px;font-weight:700}
+#night-watch .nw-note{font-size:15px;max-width:90ch}
+#night-watch .nw-map{display:block}
+#night-watch h2{margin:10px 0 4px}
+#night-watch .nw-links{margin-top:22px;display:flex;gap:10px 24px;flex-wrap:wrap}
+@media(max-width:700px){#night-watch .nw-screen,#night-watch .nw-grid{grid-template-columns:1fr;gap:14px}}
 </style></head>
-<body><nav class="in"><a href="#home" class="brand"><img src="logo.svg" alt=""><div>BROKEN EARTH<span>INDUSTRIES</span></div></a><div class="row"><a href="#the-broken">The Broken</a><a href="#mods">Mods</a><a href="#armory">Armory</a><a href="#build">What I build</a><a class="ask" href="#request">Send an idea ↗</a></div></nav>
+<body><nav class="in"><a href="#home" class="brand"><img src="logo.svg" alt=""><div>BROKEN EARTH<span>INDUSTRIES</span></div></a><div class="row"><a href="#night-watch">Night Watch</a><a href="#the-broken">The Broken</a><a href="#mods">Mods</a><a href="#armory">Armory</a><a href="#build">What I build</a><a class="ask" href="#request">Send an idea ↗</a></div></nav>
 <main id="home"><div class="hero"><img src="downpour-crash.png" alt="Snow blows across a downed Skyranger in the neon streets of Quartermaster"><div class="in lead"><div class="tag">XCOM 2 / War of the Chosen</div><h1>Broken Earth<span>Industries</span></h1><p>I’m War_Daddy. This time I’ve put your squad inside a crashed Skyranger. Where does your first blue move end?</p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308" class="btn">Downpour on Steam ↗</a> <a class="browse" href="#downpour">Screenshots &amp; trailer ↓</a><div class="marker">Downpour &nbsp; / &nbsp; In-game capture</div></div></div>
+<section id="night-watch" class="in" aria-labelledby="nw-name">
+<div class="tag">Broken Earth Industries / XCOM 2 · War of the Chosen</div>
+<h2 id="nw-name">NIGHT WATCH</h2>
+<p class="nw-date"><time datetime="2026-12-30T21:00:00-05:00">December 30, 2026 · 9 PM EST</time></p>
+<a class="nw-map" href="night-watch/01-Avenger.png"><img src="night-watch/01-Avenger.png" alt="The Avenger from above, with the Skyranger on the left and command globe on the right." width="1920" height="1080" decoding="async"></a>
+<p>Find the Skyranger on the left. Now find the bunks. How many turns would it take your best soldier to get there?</p>
+<div class="nw-grid"><a href="night-watch/02-Night-Watch.png"><img src="night-watch/02-Night-Watch.png" alt="Three soldiers cover the approaches to the bunks." width="1920" height="1080" decoding="async"></a><a href="night-watch/03-Return-Fire.png"><img src="night-watch/03-Return-Fire.png" alt="A defender fires a pistol at an ADVENT Priest in the passage." width="1920" height="1080" decoding="async"></a><a href="night-watch/04-Impact.png"><img src="night-watch/04-Impact.png" alt="The hit throws the Priest back in a burst of sparks. The damage counter reads eight." width="1920" height="1080" decoding="async"></a></div>
+<p>The Avenger has been boarded. Fight inside the ship in a new <strong>Avenger Defense mission and map for XCOM 2: War of the Chosen</strong>.</p>
+<p class="nw-note">All four images are in-game test captures. Select a shot to see it at full size.</p>
+<div class="nw-screen"><div><iframe title="NIGHT WATCH — Launch trailer" src="https://www.youtube-nocookie.com/embed/c3M_27369Cs" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><a href="https://youtu.be/c3M_27369Cs">Launch trailer on YouTube ↗</a></div>
+<div><iframe title="NIGHT WATCH — Gameplay" src="https://www.youtube-nocookie.com/embed/3a-0iB8O6Pw" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><a href="https://youtu.be/3a-0iB8O6Pw">Gameplay on YouTube ↗</a></div></div>
+<p class="nw-note">The trailer includes AI-assisted animation, flashing lights and loud impacts. The gameplay clip uses in-game test footage with added sound.</p>
+<div class="nw-links"><a href="https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500">Steam Workshop ↗</a><a href="https://www.reddit.com/r/xcom2mods/comments/1yx4pa4/night_watch_wotc_the_avenger_has_been_boarded/">Join the discussion on Reddit ↗</a></div>
+<p>— War-Daddy</p>
+</section>
 <section id="the-broken" class="in" aria-labelledby="broken-name">
 <div class="broken-film"><iframe title="The Broken — XCOM 2 War of the Chosen cinematic trailer" src="https://www.youtube-nocookie.com/embed/TKSUvqNtiw8" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
 <p><a href="https://www.youtube.com/watch?v=TKSUvqNtiw8">Watch on YouTube ↗</a> · 5:01 · AI-assisted cinematic</p>
