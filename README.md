@@ -6,7 +6,7 @@
 
 ## NIGHT WATCH
 
-**December 30, 2026 · 9 PM EST** · Broken Earth Industries
+Mission and map launch **December 30, 2026 · 9 PM EST** · Broken Earth Industries
 
 [![The Avenger from above, with the Skyranger on the left and command globe on the right.](night-watch/01-Avenger.png)](night-watch/01-Avenger.png)
 
@@ -18,7 +18,9 @@ Find the Skyranger on the left. Now find the bunks. How many turns would it take
 
 The Avenger has been boarded. Fight inside the ship in a new **Avenger Defense mission and map for XCOM 2: War of the Chosen**.
 
-### Watch NIGHT WATCH
+<a name="watch-night-watch"></a>
+
+### Trailer & gameplay
 
 | [▶ **Launch trailer** · 1:38](https://youtu.be/c3M_27369Cs) | [▶ **Gameplay** · 0:18](https://youtu.be/3a-0iB8O6Pw) |
 | :---: | :---: |
@@ -28,7 +30,7 @@ The Avenger has been boarded. Fight inside the ship in a new **Avenger Defense m
 
 *Four in-game test captures. The trailer includes AI-assisted animation and flashing lights. The gameplay clip has added sound.*
 
-[Steam Workshop](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Join the discussion on Reddit](https://www.reddit.com/r/xcom2mods/comments/1yx4pa4/night_watch_wotc_the_avenger_has_been_boarded/)
+[War-Daddy’s Workshop](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Join the discussion on Reddit](https://www.reddit.com/r/xcom2mods/comments/1yx4pa4/night_watch_wotc_the_avenger_has_been_boarded/)
 
 — War-Daddy
 
