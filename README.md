@@ -18,7 +18,13 @@ Find the Skyranger on the left. Now find the bunks. How many turns would it take
 
 The Avenger has been boarded. Fight inside the ship in a new **Avenger Defense mission and map for XCOM 2: War of the Chosen**.
 
-[Watch the launch trailer](https://youtu.be/c3M_27369Cs) · [See the gameplay](https://youtu.be/3a-0iB8O6Pw) · [Full gallery](https://bergeth25-arch.github.io/broken-earth-industries/#night-watch)
+### Watch NIGHT WATCH
+
+| [▶ **Launch trailer** · 1:38](https://youtu.be/c3M_27369Cs) | [▶ **Gameplay** · 0:18](https://youtu.be/3a-0iB8O6Pw) |
+| :---: | :---: |
+| [![Play the Night Watch cinematic launch trailer on YouTube](night-watch/launch-video.jpg)](https://youtu.be/c3M_27369Cs) | [![Play the Night Watch in-game action clip on YouTube](night-watch/gameplay-video.jpg)](https://youtu.be/3a-0iB8O6Pw) |
+
+[Play both videos on the Broken Earth Industries gallery](https://bergeth25-arch.github.io/broken-earth-industries/#nw-videos)
 
 *Four in-game test captures. The trailer includes AI-assisted animation and flashing lights. The gameplay clip has added sound.*
 
