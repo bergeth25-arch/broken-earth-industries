@@ -1,7 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Broken Earth Industries · XCOM 2 mods by War_Daddy</title>
-<meta name="description" content="Downpour, Noon Went Black and 13 more public XCOM 2 War of the Chosen mods by War_Daddy. Browse screenshots, requirements and Steam links."><meta property="og:image" content="https://bergeth25-arch.github.io/broken-earth-industries/downpour-crash.png"><link rel="icon" href="logo.svg">
+<meta name="description" content="Defend the Avenger from the inside in Night Watch. Explore XCOM 2: War of the Chosen maps, weapons and armor by War_Daddy at Broken Earth Industries.">
+<meta property="og:title" content="Night Watch · Broken Earth Industries">
+<meta property="og:description" content="Defend the Avenger from the inside. Two decks. Five waves. Where do you make your stand?">
+<meta property="og:image" content="https://bergeth25-arch.github.io/broken-earth-industries/night-watch/version-1/Hangar.png">
+<meta property="og:image:alt" content="The Skyranger in its bay aboard the Avenger">
+<link rel="icon" href="logo.svg">
 <style>
 *{box-sizing:border-box}html{background:#0b1218;color:#f4f2e9;scroll-padding-top:1rem}body{margin:0;font:17px/1.55 'Segoe UI',Arial,sans-serif;--rust:#ff6842;--ice:#72d4ff;--edge:#34444e;--muted:#bbc8ce}a{color:inherit;text-underline-offset:4px}a:hover,summary:hover{color:var(--ice)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ice);outline-offset:4px}
 nav,.row,.pager,footer,.bar{display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav,footer,.bar{justify-content:space-between}.in{width:min(90%,1360px);margin:auto}nav{padding:19px 0}.brand{font-weight:900;line-height:1.08;font-size:16px;letter-spacing:.04em;display:flex;align-items:center;gap:12px}.brand span{display:block;font:700 11px/1.3 Consolas,monospace;letter-spacing:.38em;color:var(--muted);margin-top:4px}.brand img{width:43px}nav a,.btn,.pager a{text-decoration:none}nav .row{font-weight:600;font-size:15px;gap:clamp(14px,3.1vw,52px)}.ask{color:var(--ice)}
@@ -62,33 +67,77 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 #the-broken .broken-film p,#the-broken small{font-size:14px;color:var(--muted)}
 @media(max-width:880px){#the-broken{grid-template-columns:1fr}#the-broken .broken-story{grid-row:1}}
 
-#night-watch .nw-date{color:var(--ice);font-weight:700}
-#night-watch .nw-grid,#night-watch .nw-screen{display:grid;gap:clamp(8px,1vw,16px);margin-top:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
-#night-watch img,#night-watch iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--edge);background:#03090d}
-#night-watch .nw-screen{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:30px}
-#night-watch .nw-screen a{display:inline-block;margin-top:8px;font-weight:700}
-#night-watch .nw-note{font-size:15px;max-width:90ch}
-#night-watch .nw-map{display:block}
-#night-watch h2{margin:10px 0 4px}
-#night-watch .nw-links{margin-top:22px;display:flex;gap:10px 24px;flex-wrap:wrap}
-@media(max-width:700px){#night-watch .nw-screen,#night-watch .nw-grid{grid-template-columns:1fr;gap:14px}}
+/* Night Watch cover */
+nav.in .row{gap:12px clamp(15px,1.8vw,32px)}
+@media(max-width:1080px){nav.in{gap:15px;padding-block:14px}nav.in .row{width:100%;justify-content:space-between}}
+@media(max-width:690px){nav.in .row{justify-content:flex-start;gap:9px 16px;font-size:13px}nav.in .row a[href="#armory"],nav.in .row a[href="#build"]{display:none}nav.in .row a[href="#mods"]{order:-1}nav.in .row a[href="#night-watch"]{order:-2}}
+.nw-cover{position:relative;isolation:isolate;overflow:hidden;background:#080e13;border-block:1px solid var(--edge)}
+.nw-cover .nw-photo{position:absolute;inset:0 0 0 30%;z-index:-2}
+.nw-photo img{width:100%;height:100%;object-fit:cover;object-position:45% 44%;display:block}
+.nw-cover:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#080e13 30%,#080e13ee 33%,#080e1399 41%,transparent 57%),linear-gradient(0deg,#04090f99,transparent 23%)}
+.nw-lead{position:relative;padding-block:clamp(44px,4.7vw,82px)}
+.nw-cover h1{font-size:clamp(76px,8.9vw,144px);margin:22px 0 20px;line-height:.95}
+.nw-cover h1 span{color:var(--rust)}
+.nw-lead .nw-hook{font-weight:650;font-size:clamp(21px,1.92vw,31px);line-height:1.16;letter-spacing:-.03em;color:#fff;max-width:24ch;text-wrap:balance}
+.nw-cover .nw-intro{font-size:17px;max-width:38ch;line-height:1.43;margin-top:14px;text-wrap:pretty}
+.nw-cta{display:flex;align-items:center;gap:13px 21px;flex-wrap:wrap;margin-top:25px}
+.nw-cta .btn{margin:0}
+.nw-cta .browse{margin:0;font-size:15px;text-shadow:0 1px 5px #08101a}
+.nw-cta .browse:hover{color:var(--ice)}
+.nw-cover .nw-location{position:absolute;bottom:22px;right:0;background:#081017eb;color:#faf8ef;letter-spacing:.12em;font:700 13px Consolas,monospace;text-decoration:none;padding:8px 14px;text-transform:uppercase;border-left:3px solid var(--rust)}
+.nw-location:hover{color:var(--ice)}
+#night-watch{padding-block:clamp(38px,4.1vw,66px)}
+.nw-section-lead{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
+#night-watch .nw-section-lead p{max-width:56ch;font-size:clamp(16px,1.3vw,19px);text-wrap:pretty}
+#night-watch h2{font-size:clamp(38px,4.1vw,64px);text-wrap:balance}
+.nw-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.5vw,25px);margin:25px 0 14px}
+.nw-gallery a{display:block;text-decoration:none}
+.nw-gallery img{border:1px solid var(--edge);display:block;width:100%;height:auto}
+.nw-gallery a:hover img{outline:2px solid var(--ice)}
+#night-watch .nw-note{max-width:100%;font-size:15px;margin-bottom:24px}
+.nw-info{border-top:1px solid var(--edge);padding-top:21px;display:grid;grid-template-columns:1.45fr 1fr;gap:32px}
+.nw-info p{color:#d6e0e6;font-size:16px;max-width:66ch}
+.nw-info .nw-warn{border-left:3px solid var(--rust);padding-left:17px;color:var(--muted)}
+.nw-info .nw-warn strong{display:block;color:#fff}
+#night-watch .nw-links{margin-top:27px;display:flex;gap:14px 29px;flex-wrap:wrap;font-size:15px;color:var(--ice);font-weight:600}
+@media(max-width:1050px){.nw-cover .nw-photo{left:33%}.nw-cta{align-items:flex-start;flex-direction:column}.nw-cover .nw-intro{max-width:33ch}.nw-lead .nw-hook{max-width:19ch}}
+@media(max-width:760px){
+.nw-cover .nw-photo{position:relative;inset:auto;display:block;aspect-ratio:16/9}
+.nw-cover:before{background:linear-gradient(0deg,#080e13 0%,transparent 100%);top:32vw;bottom:auto;height:25vw}
+.nw-lead{padding:0 0 33px;margin-top:-5vw}
+.nw-cover h1{font-size:clamp(51px,12.1vw,84px);margin:13px 0 16px}
+.nw-cover h1 span{display:inline}.nw-cover .nw-intro,.nw-lead .nw-hook{max-width:100%}
+.nw-cover .nw-location{right:0;top:calc(-51vw + 12px);bottom:auto;font-size:11px;padding:6px 10px}
+.nw-cta{flex-direction:row;align-items:center}
+.nw-section-lead,.nw-info{grid-template-columns:1fr;gap:15px}.nw-gallery{grid-template-columns:1fr 1fr;gap:10px}.nw-gallery a:first-child{grid-column:1/-1}
+}
+@media(max-width:520px){.nw-gallery{grid-template-columns:1fr}.nw-cta{flex-direction:column;align-items:flex-start}.nw-cta .btn{font-size:13px}}
 </style></head>
-<body><nav class="in"><a href="#home" class="brand"><img src="logo.svg" alt=""><div>BROKEN EARTH<span>INDUSTRIES</span></div></a><div class="row"><a href="#night-watch">Night Watch</a><a href="#the-broken">The Broken</a><a href="#mods">Mods</a><a href="source.html">Source &amp; downloads</a><a href="#armory">Armory</a><a href="#build">What I build</a><a class="ask" href="#request">Send an idea ↗</a></div></nav>
-<main id="home"><div class="hero"><img src="downpour-crash.png" alt="Snow blows across a downed Skyranger in the neon streets of Quartermaster"><div class="in lead"><div class="tag">XCOM 2 / War of the Chosen</div><h1>Broken Earth<span>Industries</span></h1><p>I’m War_Daddy. This time I’ve put your squad inside a crashed Skyranger. Where does your first blue move end?</p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3863096308" class="btn">Downpour on Steam ↗</a> <a class="browse" href="#downpour">Screenshots &amp; trailer ↓</a><div class="marker">Downpour &nbsp; / &nbsp; In-game capture</div></div></div>
+<body><nav class="in"><a href="#home" class="brand"><img src="logo.svg" alt=""><div>BROKEN EARTH<span>INDUSTRIES</span></div></a><div class="row"><a href="#night-watch">Night Watch</a><a href="#downpour">Downpour</a><a href="#the-broken">The Broken</a><a href="#mods">Mods</a><a href="source.html">Source &amp; downloads</a><a href="#armory">Armory</a><a href="#build">What I build</a><a class="ask" href="#request">Send an idea ↗</a></div></nav>
+<main id="home">
+<div class="nw-cover">
+<div class="nw-photo"><img src="night-watch/version-1/Hangar.png" width="1920" height="1080" fetchpriority="high" alt="The Skyranger parked among stacks of cargo aboard the Avenger"></div>
+<div class="in nw-lead">
+<div class="tag">XCOM 2 / War of the Chosen</div>
+<h1>Night <span>Watch</span></h1>
+<p class="nw-hook">Defend the Avenger from the inside.</p>
+<p class="nw-intro">You spend the whole campaign getting your soldiers home. Then one night you hear gunfire in the barracks.</p>
+<div class="nw-cta"><a class="btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3868460370">Get Night Watch on Steam ↗</a><a class="browse" href="#night-watch">Inside the mission ↓</a><a class="browse" href="https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500">Browse all my Steam mods ↗</a></div>
+<a class="nw-location" href="night-watch/version-1/Hangar.png" aria-label="Open Hangar at full size">Hangar</a>
+</div></div>
 <section id="night-watch" class="in" aria-labelledby="nw-name">
-<div class="tag">Broken Earth Industries / XCOM 2 · War of the Chosen</div>
-<h2 id="nw-name">NIGHT WATCH</h2>
-<p class="nw-date"><time datetime="2026-12-30T21:00:00-05:00">December 30, 2026 · 9 PM EST</time></p>
-<a class="nw-map" href="night-watch/01-Avenger.png"><img src="night-watch/01-Avenger.png" alt="The Avenger from above, with the Skyranger on the left and command globe on the right." width="1920" height="1080" decoding="async"></a>
-<p>Find the Skyranger on the left. Now find the bunks. How many turns would it take your best soldier to get there?</p>
-<div class="nw-grid"><a href="night-watch/02-Night-Watch.png"><img src="night-watch/02-Night-Watch.png" alt="Three soldiers cover the approaches to the bunks." width="1920" height="1080" decoding="async"></a><a href="night-watch/03-Return-Fire.png"><img src="night-watch/03-Return-Fire.png" alt="A defender fires a pistol at an ADVENT Priest in the passage." width="1920" height="1080" decoding="async"></a><a href="night-watch/04-Impact.png"><img src="night-watch/04-Impact.png" alt="The hit throws the Priest back in a burst of sparks. The damage counter reads eight." width="1920" height="1080" decoding="async"></a></div>
-<p>The Avenger has been boarded. Fight inside the ship in a new <strong>Avenger Defense mission and map for XCOM 2: War of the Chosen</strong>.</p>
-<p class="nw-note">All four images are in-game test captures. Select a shot to see it at full size.</p>
-<div class="nw-screen" id="nw-videos"><div><iframe title="NIGHT WATCH — Launch trailer" src="https://www.youtube-nocookie.com/embed/c3M_27369Cs" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><a href="https://youtu.be/c3M_27369Cs">Launch trailer on YouTube ↗</a></div>
-<div><iframe title="NIGHT WATCH — Gameplay" src="https://www.youtube-nocookie.com/embed/3a-0iB8O6Pw" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><a href="https://youtu.be/3a-0iB8O6Pw">Gameplay on YouTube ↗</a></div></div>
-<p class="nw-note">The trailer contains flashing lights and loud impacts. The gameplay clip uses in-game test footage with added sound.</p>
-<div class="nw-links"><a href="https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500">Steam Workshop ↗</a><a href="https://www.reddit.com/r/xcom2mods/comments/1yx4pa4/night_watch_wotc_the_avenger_has_been_boarded/">Join the discussion on Reddit ↗</a></div>
-<p>— War-Daddy</p>
+<div class="nw-section-lead"><div><div class="tag">The Inquisition / Version 1</div>
+<h2 id="nw-name">Who covers the ramp?</h2></div>
+<p>I missed base defense in <em>Enemy Within</em>. A lot of you told me you did, too. So we built a fight across two decks of the Avenger. Take a look at the last two shots. Same soldier, same spot, one action point apart.</p></div>
+<div class="nw-gallery"><a href="night-watch/version-1/02-Open-Ramp.png" aria-label="Enlarge the skyranger ramp"><img src="night-watch/version-1/02-Open-Ramp.png" alt="The open ramp leads into the Skyranger" width="1920" height="1080" loading="lazy"></a>
+<a href="night-watch/version-1/03-Off-Duty.png" aria-label="Enlarge off duty"><img src="night-watch/version-1/03-Off-Duty.png" alt="An off-duty soldier at the equipment station inside the Skyranger" width="1920" height="1080" loading="lazy"></a>
+<a href="night-watch/version-1/04-One-Action-Point-Later.png" aria-label="Enlarge one action point later"><img src="night-watch/version-1/04-One-Action-Point-Later.png" alt="The same soldier wearing armor on the same tile" width="1920" height="1080" loading="lazy"></a></div>
+<p class="nw-note">We took these photos during development. The last two are from my campaign. Starting gear and some enemies differ in Version 1.</p>
+<div class="nw-info">
+<p>Four defenders start fully equipped. The others can get their own kit back inside the Skyranger. Now you’ve got a choice. Hold the ramp for the next soldier, or head for the infirmary to protect the wounded? You’ve got five waves to get through.</p>
+<p class="nw-warn"><strong>Make a separate save before you start.</strong>Losing the Avenger ends your campaign. The Steam version hasn’t been playtested yet. Look for <b>Play Night Watch Now</b> from enemy force level 6.</p>
+</div>
+<div class="nw-links" id="nw-videos"><a href="https://www.reddit.com/r/Xcom/comments/1yze3qy/we_built_a_base_defense_mission_inside_the/">Join the conversation on Reddit ↗</a><a href="https://www.youtube.com/@BrokenEarthIndustries">Broken Earth Industries on YouTube ↗</a><a href="#mods">Explore the mod gallery ↓</a></div>
 </section>
 <section id="the-broken" class="in" aria-labelledby="broken-name">
 <div class="broken-film"><iframe title="The Broken — XCOM 2 War of the Chosen cinematic trailer" src="https://www.youtube-nocookie.com/embed/TKSUvqNtiw8" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
@@ -139,16 +188,16 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
  <div class="cardtext"><small>Weapons / Workshop cover</small><h3>Winkler Combat Axes</h3><p>One axe goes end over end. The other stays with you. That’s why I made a pair.</p></div>
  <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861866764">Steam ↗</a><a href="#winkler" data-open="winkler">Read notes</a><a href="source.html#MapleAxes" aria-label="Source code and downloads for Winkler Combat Axes">Code &amp; ZIP</a></div></article><article id="throw" data-cat="Weapons"><a href="#throw" class="art" data-open="throw" aria-label="Read about Mjolnir &amp; Stormbreaker"><img src="cover-throw.jpg" alt="Mjolnir &amp; Stormbreaker · Promotional art" loading="lazy"></a>
  <div class="cardtext"><small>Weapons / Promotional art</small><h3>Mjolnir &amp; Stormbreaker</h3><p>Throw either weapon. Then have a quiet discussion about who’s going to go and get it.</p></div>
- <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861849279">Steam ↗</a><a href="#throw" data-open="throw">Read notes</a><a href="source.html#EndgameThrows" aria-label="Source code and downloads for Mjolnir &amp; Stormbreaker">Code &amp; ZIP</a></div></article><article id="darklance" data-cat="Weapons"><a href="#darklance" class="art" data-open="darklance" aria-label="Read about Darklance, Rebuilt"><img src="cover-darklance.jpg" alt="Darklance, Rebuilt · Offline render" loading="lazy"></a>
- <div class="cardtext"><small>Weapons / Offline render</small><h3>Darklance, Rebuilt</h3><p>The Hunter had a very nice rifle. I had some concerns about which end of it we were on.</p></div>
- <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831126">Steam ↗</a><a href="#darklance" data-open="darklance">Read notes</a><a href="source.html#DarklanceRebuilt" aria-label="Source code and downloads for Darklance, Rebuilt">Code &amp; ZIP</a></div></article><article id="raptor" data-cat="Weapons"><a href="#raptor" class="art" data-open="raptor" aria-label="Read about Raptor Field Refits"><img src="cover-raptor.jpg" alt="Raptor Field Refits · Offline renders" loading="lazy"></a>
- <div class="cardtext"><small>Weapons / Offline renders</small><h3>Raptor Field Refits</h3><p>Three sniper rifles. You can move and still take the shot. You’ll have to find another excuse.</p></div>
- <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Steam ↗</a><a href="#raptor" data-open="raptor">Read notes</a><a href="source.html#WarRaptors" aria-label="Source code and downloads for Raptor Field Refits">Code &amp; ZIP</a></div></article><article id="raptor-ex" data-cat="Weapons"><a href="#raptor-ex" class="art" data-open="raptor-ex" aria-label="Read about Raptor EX"><img src="cover-raptor-ex.jpg" alt="Raptor EX · Offline renders" loading="lazy"></a>
- <div class="cardtext"><small>Weapons / Offline renders</small><h3>Raptor EX</h3><p>Three loud pistols for the days you’d like to keep the psi amp and shoot somebody anyway.</p></div>
- <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Steam ↗</a><a href="#raptor-ex" data-open="raptor-ex">Read notes</a><a href="source.html#EXMerlin" aria-label="Source code and downloads for Raptor EX">Code &amp; ZIP</a></div></article><article id="wraith" data-cat="Weapons"><a href="#wraith" class="art" data-open="wraith" aria-label="Read about Wraith EX"><img src="cover-wraith.jpg" alt="Wraith EX · Offline renders" loading="lazy"></a>
- <div class="cardtext"><small>Weapons / Offline renders</small><h3>Wraith EX</h3><p>Veil and Osprey are quiet. You can still break concealment. I’d rather you heard that here.</p></div>
- <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549">Steam ↗</a><a href="#wraith" data-open="wraith">Read notes</a><a href="source.html#EXTrio" aria-label="Source code and downloads for Wraith EX">Code &amp; ZIP</a></div></article><article id="warden-forge" data-cat="Armor"><a href="#warden-forge" class="art" data-open="warden-forge" aria-label="Read about Warden Forge"><img src="cover-warden-forge.jpg" alt="Warden Forge · Blender renders" loading="lazy"></a>
- <div class="cardtext"><small>Armor / Blender renders</small><h3>Warden Forge</h3><p>Three worn suits for soldiers whose armor ought to remember what happened to them.</p></div>
+ <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861849279">Steam ↗</a><a href="#throw" data-open="throw">Read notes</a><a href="source.html#EndgameThrows" aria-label="Source code and downloads for Mjolnir &amp; Stormbreaker">Code &amp; ZIP</a></div></article><article id="darklance" data-cat="Weapons"><a href="#darklance" class="art" data-open="darklance" aria-label="Read about Darklance, Rebuilt"><img src="cover-darklance.jpg" alt="Darklance, Rebuilt · Model preview" loading="lazy"></a>
+ <div class="cardtext"><small>Weapons / Model preview</small><h3>Darklance, Rebuilt</h3><p>The Hunter had a very nice rifle. I had some concerns about which end of it we were on.</p></div>
+ <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831126">Steam ↗</a><a href="#darklance" data-open="darklance">Read notes</a><a href="source.html#DarklanceRebuilt" aria-label="Source code and downloads for Darklance, Rebuilt">Code &amp; ZIP</a></div></article><article id="raptor" data-cat="Weapons"><a href="#raptor" class="art" data-open="raptor" aria-label="Read about Raptor Field Refits"><img src="cover-raptor.jpg" alt="Raptor Field Refits · Model previews" loading="lazy"></a>
+ <div class="cardtext"><small>Weapons / Model previews</small><h3>Raptor Field Refits</h3><p>Three sniper rifles. You can move and still take the shot. You’ll have to find another excuse.</p></div>
+ <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Steam ↗</a><a href="#raptor" data-open="raptor">Read notes</a><a href="source.html#WarRaptors" aria-label="Source code and downloads for Raptor Field Refits">Code &amp; ZIP</a></div></article><article id="raptor-ex" data-cat="Weapons"><a href="#raptor-ex" class="art" data-open="raptor-ex" aria-label="Read about Raptor EX"><img src="cover-raptor-ex.jpg" alt="Raptor EX · Model previews" loading="lazy"></a>
+ <div class="cardtext"><small>Weapons / Model previews</small><h3>Raptor EX</h3><p>Three loud pistols for the days you’d like to keep the psi amp and shoot somebody anyway.</p></div>
+ <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Steam ↗</a><a href="#raptor-ex" data-open="raptor-ex">Read notes</a><a href="source.html#EXMerlin" aria-label="Source code and downloads for Raptor EX">Code &amp; ZIP</a></div></article><article id="wraith" data-cat="Weapons"><a href="#wraith" class="art" data-open="wraith" aria-label="Read about Wraith EX"><img src="cover-wraith.jpg" alt="Wraith EX · Model previews" loading="lazy"></a>
+ <div class="cardtext"><small>Weapons / Model previews</small><h3>Wraith EX</h3><p>Veil and Osprey are quiet. You can still break concealment. I’d rather you heard that here.</p></div>
+ <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549">Steam ↗</a><a href="#wraith" data-open="wraith">Read notes</a><a href="source.html#EXTrio" aria-label="Source code and downloads for Wraith EX">Code &amp; ZIP</a></div></article><article id="warden-forge" data-cat="Armor"><a href="#warden-forge" class="art" data-open="warden-forge" aria-label="Read about Warden Forge"><img src="cover-warden-forge.jpg" alt="Warden Forge · Blender previews" loading="lazy"></a>
+ <div class="cardtext"><small>Armor / Blender previews</small><h3>Warden Forge</h3><p>Three worn suits for soldiers whose armor ought to remember what happened to them.</p></div>
  <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861785535">Steam ↗</a><a href="#warden-forge" data-open="warden-forge">Read notes</a><a href="source.html#BEIWardenForge" aria-label="Source code and downloads for Warden Forge">Code &amp; ZIP</a></div></article><article id="bellwarden" data-cat="Enemies"><a href="#bellwarden" class="art" data-open="bellwarden" aria-label="Read about The Bellwarden"><img src="cover-bellwarden.jpg" alt="The Bellwarden · Promotional art" loading="lazy"></a>
  <div class="cardtext"><small>Enemies / Promotional art</small><h3>The Bellwarden</h3><p>I gave an ADVENT Priest ruler reactions. Then I gave him a choir.</p></div>
  <div class="actions"><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861849114">Steam ↗</a><a href="#bellwarden" data-open="bellwarden">Read notes</a><a href="source.html#Bellwarden" aria-label="Source code and downloads for The Bellwarden">Code &amp; ZIP</a></div></article><article id="arctic" data-cat="Abilities"><a href="#arctic" class="art" data-open="arctic" aria-label="Read about Arctic Push"><img src="arctic-ground-strike.jpg" alt="Arctic Push ground strike captured in-game" loading="lazy"></a>
@@ -309,7 +358,7 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <p>Both use the hidden tertiary weapon slot for the throwing axe. Unequip any paired weapon already using that slot. The spare comes with the pair.</p>
 <h3>Requirements</h3>
 <p>XCOM 2 with War of the Chosen and Alien Hunters enabled, plus <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495">Community Highlander</a> and the <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2534737016">Alien Hunters Highlander plugin</a>.</p>
-<p><strong>Public beta</strong> • The gallery shows offline renders of the mod models. The purchase version compiled and passed offline package checks. I still need feedback on Engineering purchases, throws, equipment conflicts and balance in a live campaign. Please use a separate save and enable only one copy of MapleAxes.</p>
+<p><strong>Public beta</strong> • The gallery shows the models outside the game. The purchase version compiled and passed offline package checks. I still need feedback on Engineering purchases, throws, equipment conflicts and balance in a live campaign. Please use a separate save and enable only one copy of MapleAxes.</p>
 <p><strong>Please leave a comment.</strong></p>
 <p>What did you leave on the Avenger to make room for these? If the answer was the medikit, I’d like to hear how the rest of the afternoon went.</p>
 <p>If you’ve ever gotten paired weapons to play nicely with other equipment mods, please tell me what you learned. I’d love to spare the next guy some of that trial and error.</p>
@@ -344,7 +393,7 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <h3>Engineering</h3>
 <p><strong>War of the Chosen • 125 Supplies apiece</strong></p>
 <p>Available from the start. Build one at a time. You won’t get freebies when you start a campaign, load a save or return from a mission.</p>
-<p><strong>Beta notes</strong> • The images are offline renders. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of DarklanceRebuilt. For bugs, include the weapon, slot and other active mods.</p>
+<p><strong>Beta notes</strong> • The images show the models outside the game. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of DarklanceRebuilt. For bugs, include the weapon, slot and other active mods.</p>
 <p><strong>Please leave a comment.</strong></p>
 <p>At what point in your campaign would this feel earned? If you’ve designed research projects or weapon unlocks, I’d love to know how you make that first trip to Engineering feel like an occasion.</p>
 <p>Thanks for taking a look at the little things I did to this rifle. If there’s another piece of alien hardware you’d like to see held together by human ingenuity and a couple of clamps, give me a name. I’d like to build it for us.</p>
@@ -360,7 +409,7 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <h3>Engineering</h3>
 <p><strong>War of the Chosen • 75 Supplies apiece</strong></p>
 <p>Available from the start. Build one at a time. You won’t get freebies when you start a campaign, load a save or return from a mission.</p>
-<p><strong>Beta notes</strong> • The images are offline renders. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of WarRaptors. For bugs, include the weapon, slot and other active mods.</p>
+<p><strong>Beta notes</strong> • The images show the models outside the game. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of WarRaptors. For bugs, include the weapon, slot and other active mods.</p>
 <p><strong>Please leave a comment.</strong></p>
 <p>I’m curious which rifle you picked first and which one was still on your sniper ten missions later. I suspect those are two different questions.</p>
 <p>If you’ve built sniper classes, when does a one-action shot start crowding out the rest of the skill tree? I’d love to learn from the people who’ve already wrestled with that one.</p>
@@ -379,7 +428,7 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <h3>Engineering</h3>
 <p><strong>War of the Chosen • 35 Supplies apiece</strong></p>
 <p>Available from the start. Build one at a time. You won’t get freebies when you start a campaign, load a save or return from a mission.</p>
-<p><strong>Beta notes</strong> • The images are offline renders. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of EXMerlin. For bugs, include the weapon, slot and other active mods.</p>
+<p><strong>Beta notes</strong> • The images show the models outside the game. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of EXMerlin. For bugs, include the weapon, slot and other active mods.</p>
 <p><strong>Please leave a comment.</strong></p>
 <p>Who got a pistol that ordinarily wouldn’t have one? Send me that loadout. Some of you are doing things in the Armory that would never occur to me.</p>
 <p>If you’ve worked with utility weapons, I’d especially like to learn how you handle two mods laying claim to the same hidden slot. That’s the kind of advice that can save a whole lot of us a headache.</p>
@@ -398,7 +447,7 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <h3>Engineering</h3>
 <p><strong>War of the Chosen • 35 Supplies apiece</strong></p>
 <p>Available from the start. Build one at a time. You won’t get freebies when you start a campaign, load a save or return from a mission.</p>
-<p><strong>Beta notes</strong> • The images are offline renders. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of EXTrio. For bugs, include the weapon, slot and other active mods.</p>
+<p><strong>Beta notes</strong> • The images show the models outside the game. The public scripts compiled and the packages passed offline checks. I still need campaign feedback on purchases, equipping, sound, effects and combat. Please try a separate save and enable only one copy of EXTrio. For bugs, include the weapon, slot and other active mods.</p>
 <p><strong>Please leave a comment.</strong></p>
 <p>I’d like to know what you heard when you fired the first shot, and what everybody on the other side of the street appeared to have heard.</p>
 <p>If you’ve worked on weapon audio or concealment, what would you check first to tell whether the quieter shot is behaving as intended? I want to learn how you guys test this stuff.</p>
@@ -417,7 +466,7 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <p>Each torso comes with its hardware and a pair of little blue collar lights.</p>
 <h3>In the Armory</h3>
 <p>Enable Warden Forge in your launcher. Put a standard soldier in Warden Armor, open Customize and look for <strong>BEI Warden</strong> under torso, arms and legs. Match the numbers or do what you were going to do with that left shoulder anyway.</p>
-<p>The gallery shows Blender renders. I checked the packages, textures and part links offline. I haven’t tested the suits in a live campaign yet. For clipping or missing parts, please send the set number, body type, other armor mods and, if you can, a screenshot.</p>
+<p>The gallery shows Blender previews. I checked the packages, textures and part links offline. I haven’t tested the suits in a live campaign yet. For clipping or missing parts, please send the set number, body type, other armor mods and, if you can, a screenshot.</p>
 <p><strong>Please leave a comment.</strong></p>
 <p>Show me the soldier you gave this to. I’m genuinely interested in the long, largely unnecessary explanation of how they got their nickname.</p>
 <p>Those of you who’ve been fitting armor to these rigs for years, what’s the first pose you check for clipping? I want to learn from the people who know how to do this well.</p>
@@ -438,7 +487,7 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <p>Starting at force level 15, he gets one 15% roll per mission and needs an eligible enemy group to lead. Adjust the odds, reactions and reinforcements in <strong>Config/XComBellwarden.ini</strong>. The Last Toll is an optional SITREP for compatible mission pickers. It won’t roll on its own.</p>
 <h3>Setup and beta notes</h3>
 <p>Use War of the Chosen and <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495">Community Highlander</a>. This build uses Alien Hunters ruler code. I recommend playing with Alien Hunters enabled and the <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2534737016">Alien Hunters Highlander plugin</a>. Only use that plugin if you have the DLC enabled.</p>
-<p>Please use a separate save and enable only one copy of Bellwarden. The cover and first three gallery images are AI-assisted promotional art. The last image is an offline render of the actual mod models. The extra battle damage is specific to the artwork. The earlier headless tests covered the character, abilities and encounter rules. I still need feedback on campaign spawns, reaction timing, the choir, balance and how he looks in combat. If something goes sideways, please include the mission type and any other enemy mods you’re running.</p>
+<p>Please use a separate save and enable only one copy of Bellwarden. The cover and first three gallery images are AI-assisted promotional art. The last image is an offline view of the actual mod models. The extra battle damage is specific to the artwork. The earlier headless tests covered the character, abilities and encounter rules. I still need feedback on campaign spawns, reaction timing, the choir, balance and how he looks in combat. If something goes sideways, please include the mission type and any other enemy mods you’re running.</p>
 <p><strong>Please leave a comment.</strong></p>
 <p>Who did he mark first, and what did you do with the poor bastard? More to the point, when it was over, did you want to fight him again?</p>
 <p>Those of you who design enemies, I really want to learn how you give a player just enough warning to do something clever. If I crossed the line from difficult to tedious, tell me the exact moment I lost you.</p>
@@ -473,24 +522,24 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 <p>Thanks to everyone who’s made the Warden such a pleasure to play. Tell me what you’d put on the next button. I’d like to build it for us.</p>
 <p><a href="https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500">My Workshop</a>  •  <a href="https://bergeth25-arch.github.io/broken-earth-industries/">Studio gallery</a>  •  <a href="https://github.com/bergeth25-arch/broken-earth-industries">GitHub</a>  •  <a href="https://www.reddit.com/user/Zealousideal_Bee_114/">Reddit</a>  •  <a href="https://www.instagram.com/edb_nyc/">War_Daddy on Instagram</a></p>
 <h3>Credits</h3>
-<p>War_Daddy / Broken Earth Industries. Thanks to the Warden Class team for Warden’s Tide and its animation. Original game and Alien Hunters effects by Firaxis Games and 2K. Unofficial fan add-on made with AI assistance.</p></div></dialog></section><section class="in" id="gallery"><div class="tag">Development captures / Blender renders</div><h2>Inside Koi Gate &amp; Warden Forge</h2><div class="cards">
+<p>War_Daddy / Broken Earth Industries. Thanks to the Warden Class team for Warden’s Tide and its animation. Original game and Alien Hunters effects by Firaxis Games and 2K. Unofficial fan add-on made with AI assistance.</p></div></dialog></section><section class="in" id="gallery"><div class="tag">Development captures / Blender previews</div><h2>Inside Koi Gate &amp; Warden Forge</h2><div class="cards">
 <article><figure><a id="full" href="koi5.jpg"><img id="scene" src="koi5.jpg" alt="The intersection and station beneath the neon fish"></a><figcaption class="pager"><span id="caption" aria-live="polite">01 / 05 · Station entrance</span><button type="button" id="back" aria-label="Previous screenshot">←</button><button type="button" id="next" aria-label="Next screenshot">→</button></figcaption></figure>
 <h3>Last Train at Koi Gate</h3><p>The ADVENT commander is heading for the station. Take the boulevard under the neon koi or cut through the shops. Just remember what happens to parked cars in XCOM.</p>
 <a class="btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861804364">Get the map on Steam ↗</a>
 <details><summary>Requirements and mission notes</summary><p>Requires War of the Chosen, Tactical Legacy Pack, Shen’s Last Gift and the four Workshop items linked on Steam. This district can appear on Neutralize Field Commander missions. These are real V3 test captures. The standalone release still needs a full campaign test.</p></details></article>
-<article><a href="warden.jpg"><img class="armor" src="warden.jpg" alt="Borrowed Time, Last Lift and Burrower armor renders"></a><div class="pager"><span>03 / 04 / 06 · Blender renders</span><a href="warden.jpg">Full size ↗</a></div>
+<article><a href="warden.jpg"><img class="armor" src="warden.jpg" alt="Borrowed Time, Last Lift and Burrower armor models"></a><div class="pager"><span>03 / 04 / 06 · Blender previews</span><a href="warden.jpg">Full size ↗</a></div>
 <h3>Warden Forge</h3><p>Three suits made it back. One needed a new shoulder, one kept its rescue handle, and one came home with chitin bolted across a wound in the plate.</p>
 <a class="btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861785535">Get the armor on Steam ↗</a>
-<details><summary>How to equip the armor</summary><p>Equip standard Warden Armor and look for BEI Warden torso, arms and legs in Customize. Both body types are supported. Cosmetics only. No stat changes, item grants or extra mods. Offline checks passed. Live campaign fit is still unverified.</p></details></article></div></section><section class="in" id="armory"><div class="tag">Render gallery / Four rifles and five sidearms</div><h2>Inside the armory</h2><p class="muted">Select a render for a closer look. Each weapon is commissioned individually in Engineering. No automatic inventory grants.</p>
-<div class="armory"><article><a href="kestrel.png"><img src="kestrel.png" loading="lazy" alt="Kestrel offline render"><small>Raptor rifle · 75 Supplies</small><h3>Kestrel</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Open on Steam ↗</a></article>
-<article><a href="vulture.png"><img src="vulture.png" loading="lazy" alt="Vulture offline render"><small>Raptor rifle · 75 Supplies</small><h3>Vulture</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Open on Steam ↗</a></article>
-<article><a href="north41.png"><img src="north41.png" loading="lazy" alt="North 41 offline render"><small>Raptor rifle · 75 Supplies</small><h3>North 41</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Open on Steam ↗</a></article>
-<article><a href="darklancerebuilt.png"><img src="darklancerebuilt.png" loading="lazy" alt="Darklance, Rebuilt offline render"><small>Heavy rifle · 125 Supplies</small><h3>Darklance, Rebuilt</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831126">Open on Steam ↗</a></article>
-<article><a href="sable.png"><img src="sable.png" loading="lazy" alt="Sable offline render"><small>Raptor EX pistol · 35 Supplies</small><h3>Sable</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Open on Steam ↗</a></article>
-<article><a href="frost.png"><img src="frost.png" loading="lazy" alt="Frost offline render"><small>Raptor EX pistol · 35 Supplies</small><h3>Frost</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Open on Steam ↗</a></article>
-<article><a href="merlin.png"><img src="merlin.png" loading="lazy" alt="Merlin offline render"><small>Raptor EX pistol · 35 Supplies</small><h3>Merlin</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Open on Steam ↗</a></article>
-<article><a href="veil.png"><img src="veil.png" loading="lazy" alt="Veil offline render"><small>Wraith EX pistol · 35 Supplies</small><h3>Veil</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549">Open on Steam ↗</a></article>
-<article><a href="osprey.png"><img src="osprey.png" loading="lazy" alt="Osprey offline render"><small>Wraith EX pistol · 35 Supplies</small><h3>Osprey</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549">Open on Steam ↗</a></article></div><p class="muted">Both EX packs use the <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495">WOTC Community Highlander</a>. Pick a secondary pistol or build the utility version to keep your secondary slot free. Suppressed shots can still break concealment.</p></section>
+<details><summary>How to equip the armor</summary><p>Equip standard Warden Armor and look for BEI Warden torso, arms and legs in Customize. Both body types are supported. Cosmetics only. No stat changes, item grants or extra mods. Offline checks passed. Live campaign fit is still unverified.</p></details></article></div></section><section class="in" id="armory"><div class="tag">Model gallery / Four rifles and five sidearms</div><h2>Inside the armory</h2><p class="muted">Select a model for a closer look. Each weapon is commissioned individually in Engineering. No automatic inventory grants.</p>
+<div class="armory"><article><a href="kestrel.png"><img src="kestrel.png" loading="lazy" alt="Kestrel model preview"><small>Raptor rifle · 75 Supplies</small><h3>Kestrel</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Open on Steam ↗</a></article>
+<article><a href="vulture.png"><img src="vulture.png" loading="lazy" alt="Vulture model preview"><small>Raptor rifle · 75 Supplies</small><h3>Vulture</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Open on Steam ↗</a></article>
+<article><a href="north41.png"><img src="north41.png" loading="lazy" alt="North 41 model preview"><small>Raptor rifle · 75 Supplies</small><h3>North 41</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829019">Open on Steam ↗</a></article>
+<article><a href="darklancerebuilt.png"><img src="darklancerebuilt.png" loading="lazy" alt="Darklance, Rebuilt model preview"><small>Heavy rifle · 125 Supplies</small><h3>Darklance, Rebuilt</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831126">Open on Steam ↗</a></article>
+<article><a href="sable.png"><img src="sable.png" loading="lazy" alt="Sable model preview"><small>Raptor EX pistol · 35 Supplies</small><h3>Sable</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Open on Steam ↗</a></article>
+<article><a href="frost.png"><img src="frost.png" loading="lazy" alt="Frost model preview"><small>Raptor EX pistol · 35 Supplies</small><h3>Frost</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Open on Steam ↗</a></article>
+<article><a href="merlin.png"><img src="merlin.png" loading="lazy" alt="Merlin model preview"><small>Raptor EX pistol · 35 Supplies</small><h3>Merlin</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861829199">Open on Steam ↗</a></article>
+<article><a href="veil.png"><img src="veil.png" loading="lazy" alt="Veil model preview"><small>Wraith EX pistol · 35 Supplies</small><h3>Veil</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549">Open on Steam ↗</a></article>
+<article><a href="osprey.png"><img src="osprey.png" loading="lazy" alt="Osprey model preview"><small>Wraith EX pistol · 35 Supplies</small><h3>Osprey</h3></a><a class="external" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3861831549">Open on Steam ↗</a></article></div><p class="muted">Both EX packs use the <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495">WOTC Community Highlander</a>. Pick a secondary pistol or build the utility version to keep your secondary slot free. Suppressed shots can still break concealment.</p></section>
 <section class="in" id="build"><div class="tag">Community requests</div><h2>What I can build and share</h2>
 <div class="ideas">
 <div><h3>Maps and buildings</h3><p>Give me a landmark and a bad situation. I can build a market under a rail line, a snowbound relay station or a whole town with rooftop approaches and side streets.</p></div>

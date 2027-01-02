@@ -4,6 +4,28 @@
 
 [Visit the gallery](https://bergeth25-arch.github.io/broken-earth-industries/) · [Find me on Reddit](https://www.reddit.com/user/Zealousideal_Bee_114/) · [War_Daddy on Instagram](https://www.instagram.com/edb_nyc/)
 
+## NIGHT WATCH
+
+**Defend the Avenger from the inside.** · The Inquisition · Version 1
+
+[![Hangar](night-watch/version-1/Hangar.png)](night-watch/version-1/Hangar.png)
+
+I missed base defense in *Enemy Within*. Thanks to everyone who told me what they remembered about that mission. Here’s our take on it aboard the Avenger.
+
+<a href="night-watch/version-1/02-Open-Ramp.png"><img src="night-watch/version-1/02-Open-Ramp.png" alt="The open ramp leads into the Skyranger" width="32%"></a>
+<a href="night-watch/version-1/03-Off-Duty.png"><img src="night-watch/version-1/03-Off-Duty.png" alt="An off-duty soldier at the equipment station inside the Skyranger" width="32%"></a>
+<a href="night-watch/version-1/04-One-Action-Point-Later.png"><img src="night-watch/version-1/04-One-Action-Point-Later.png" alt="The same soldier wearing armor on the same tile" width="32%"></a>
+
+The last two pictures are one action point apart. He just got his kit back. Do you leave him on the ramp to cover the next soldier, or send him down the hall to the infirmary?
+
+*We took these photos during development. The last two are from my campaign. Starting gear and some enemies differ in Version 1.*
+
+**Make a separate save before you start. Losing the Avenger ends your campaign. The Steam version hasn’t been playtested yet.**
+
+<a name="watch-night-watch"></a>
+
+[Get Night Watch on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3868460370) · [Inside the mission](https://bergeth25-arch.github.io/broken-earth-industries/#night-watch) · [Browse all my Steam mods](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Reddit](https://www.reddit.com/r/Xcom/comments/1yze3qy/we_built_a_base_defense_mission_inside_the/) · [Broken Earth Industries on YouTube](https://www.youtube.com/@BrokenEarthIndustries)
+
 <!-- mod-source-catalog -->
 ## Browse and download the mod code
 
@@ -11,36 +33,6 @@ Source code and configuration for all **15 public betas** are now available. Sta
 
 These are code downloads for reading and development. Complete playable builds remain on Steam. Night Watch and The Broken are not included. See [development setup](BUILDING.md) and [source rights and attribution](SOURCE-NOTICE.md).
 <!-- /mod-source-catalog -->
-
-## NIGHT WATCH
-
-Mission and map launch **December 30, 2026 · 9 PM EST** · Broken Earth Industries
-
-[![The Avenger from above, with the Skyranger on the left and command globe on the right.](night-watch/01-Avenger.png)](night-watch/01-Avenger.png)
-
-Find the Skyranger on the left. Now find the bunks. How many turns would it take your best soldier to get there?
-
-<a href="night-watch/02-Night-Watch.png"><img src="night-watch/02-Night-Watch.png" alt="Three soldiers cover the approaches to the bunks." width="32%"></a>
-<a href="night-watch/03-Return-Fire.png"><img src="night-watch/03-Return-Fire.png" alt="A defender fires a pistol at an ADVENT Priest in the passage." width="32%"></a>
-<a href="night-watch/04-Impact.png"><img src="night-watch/04-Impact.png" alt="The hit throws the Priest back in a burst of sparks. The damage counter reads eight." width="32%"></a>
-
-The Avenger has been boarded. Fight inside the ship in a new **Avenger Defense mission and map for XCOM 2: War of the Chosen**.
-
-<a name="watch-night-watch"></a>
-
-### Trailer & gameplay
-
-| [▶ **Launch trailer** · 1:38](https://youtu.be/c3M_27369Cs) | [▶ **Gameplay** · 0:18](https://youtu.be/3a-0iB8O6Pw) |
-| :---: | :---: |
-| [![Play the Night Watch cinematic launch trailer on YouTube](night-watch/launch-video.jpg)](https://youtu.be/c3M_27369Cs) | [![Play the Night Watch in-game action clip on YouTube](night-watch/gameplay-video.jpg)](https://youtu.be/3a-0iB8O6Pw) |
-
-[Play both videos on the Broken Earth Industries gallery](https://bergeth25-arch.github.io/broken-earth-industries/#nw-videos)
-
-*Four in-game test captures. The trailer contains flashing lights and loud impacts. The gameplay clip has added sound.*
-
-[War-Daddy’s Workshop](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Join the discussion on Reddit](https://www.reddit.com/r/xcom2mods/comments/1yx4pa4/night_watch_wotc_the_avenger_has_been_boarded/)
-
-— War-Daddy
 
 ## [The Broken · Coming soon](https://www.youtube.com/watch?v=TKSUvqNtiw8)
 
@@ -148,6 +140,6 @@ Tell me what you want your squad to face and which mods you use. A screenshot, s
 
 ## About the gallery
 
-This repository holds the website, public preview media, and source code and configuration for the 15 public betas. Get complete playable builds from Steam. The star and Koi Gate images are development captures. The gallery labels renders and promotional art separately. Check each release for its dependencies, credits and limitations.
+This repository holds the website, public preview media, and source code and configuration for the 15 public betas. Get complete playable builds from Steam. The star and Koi Gate images are development captures. The gallery identifies model previews and promotional art separately. Check each release for its dependencies, credits and limitations.
 
 XCOM 2 is by Firaxis Games and 2K. Created with Blender and Adobe Substance tools, with AI assistance from Codex and Claude. Thanks to the modders whose work makes these projects possible.
