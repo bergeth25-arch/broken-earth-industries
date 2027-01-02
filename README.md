@@ -8,7 +8,7 @@
 
 **Defend the Avenger from the inside.** · The Inquisition · Version 1
 
-[![Hangar](night-watch/version-1/Hangar.png)](night-watch/version-1/Hangar.png)
+[![The Avenger’s main deck with close-ups of the infirmary, atrium and garden. Two decks, 23 rooms.](night-watch/version-1/room-tour.jpg)](night-watch/version-1/room-tour.jpg)
 
 I missed base defense in *Enemy Within*. Thanks to everyone who told me what they remembered about that mission. Here’s our take on it aboard the Avenger.
 

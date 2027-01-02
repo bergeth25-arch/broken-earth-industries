@@ -4,8 +4,10 @@
 <meta name="description" content="Defend the Avenger from the inside in Night Watch. Explore XCOM 2: War of the Chosen maps, weapons and armor by War_Daddy at Broken Earth Industries.">
 <meta property="og:title" content="Night Watch · Broken Earth Industries">
 <meta property="og:description" content="Defend the Avenger from the inside. Two decks. Five waves. Where do you make your stand?">
-<meta property="og:image" content="https://bergeth25-arch.github.io/broken-earth-industries/night-watch/version-1/Hangar.png">
-<meta property="og:image:alt" content="The Skyranger in its bay aboard the Avenger">
+<meta property="og:image" content="https://bergeth25-arch.github.io/broken-earth-industries/night-watch/version-1/room-tour-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Avenger’s main deck with close-ups of the infirmary, atrium and garden. Two decks, 23 rooms.">
 <link rel="icon" href="logo.svg">
 <style>
 *{box-sizing:border-box}html{background:#0b1218;color:#f4f2e9;scroll-padding-top:1rem}body{margin:0;font:17px/1.55 'Segoe UI',Arial,sans-serif;--rust:#ff6842;--ice:#72d4ff;--edge:#34444e;--muted:#bbc8ce}a{color:inherit;text-underline-offset:4px}a:hover,summary:hover{color:var(--ice)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ice);outline-offset:4px}
@@ -71,12 +73,13 @@ section{padding-block:clamp(44px,5vw,76px);border-bottom:1px solid var(--edge)}h
 nav.in .row{gap:12px clamp(15px,1.8vw,32px)}
 @media(max-width:1080px){nav.in{gap:15px;padding-block:14px}nav.in .row{width:100%;justify-content:space-between}}
 @media(max-width:690px){nav.in .row{justify-content:flex-start;gap:9px 16px;font-size:13px}nav.in .row a[href="#armory"],nav.in .row a[href="#build"]{display:none}nav.in .row a[href="#mods"]{order:-1}nav.in .row a[href="#night-watch"]{order:-2}}
-.nw-cover{position:relative;isolation:isolate;overflow:hidden;background:#080e13;border-block:1px solid var(--edge)}
-.nw-cover .nw-photo{position:absolute;inset:0 0 0 30%;z-index:-2}
-.nw-photo img{width:100%;height:100%;object-fit:cover;object-position:45% 44%;display:block}
-.nw-cover:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#080e13 30%,#080e13ee 33%,#080e1399 41%,transparent 57%),linear-gradient(0deg,#04090f99,transparent 23%)}
-.nw-lead{position:relative;padding-block:clamp(44px,4.7vw,82px)}
-.nw-cover h1{font-size:clamp(76px,8.9vw,144px);margin:22px 0 20px;line-height:.95}
+.nw-cover{background:#080e13;border-block:1px solid var(--edge)}
+.nw-lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);align-items:center;gap:clamp(24px,3vw,46px);padding-block:clamp(28px,3.5vw,54px)}
+.nw-photo{display:block;min-width:0;text-decoration:none;cursor:zoom-in}
+.nw-photo picture,.nw-photo img{display:block;width:100%;height:auto}
+.nw-photo img{border:1px solid var(--edge)}
+.nw-photo:hover img{outline:2px solid var(--ice)}
+.nw-cover h1{font-size:clamp(62px,7vw,106px);margin:16px 0;line-height:.95}
 .nw-cover h1 span{color:var(--rust)}
 .nw-lead .nw-hook{font-weight:650;font-size:clamp(21px,1.92vw,31px);line-height:1.16;letter-spacing:-.03em;color:#fff;max-width:24ch;text-wrap:balance}
 .nw-cover .nw-intro{font-size:17px;max-width:38ch;line-height:1.43;margin-top:14px;text-wrap:pretty}
@@ -84,9 +87,7 @@ nav.in .row{gap:12px clamp(15px,1.8vw,32px)}
 .nw-cta .btn{margin:0}
 .nw-cta .browse{margin:0;font-size:15px;text-shadow:0 1px 5px #08101a}
 .nw-cta .browse:hover{color:var(--ice)}
-.nw-cover .nw-location{position:absolute;bottom:22px;right:0;background:#081017eb;color:#faf8ef;letter-spacing:.12em;font:700 13px Consolas,monospace;text-decoration:none;padding:8px 14px;text-transform:uppercase;border-left:3px solid var(--rust)}
-.nw-location:hover{color:var(--ice)}
-#night-watch{padding-block:clamp(38px,4.1vw,66px)}
+#nw-mission{padding-block:clamp(38px,4.1vw,66px)}
 .nw-section-lead{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
 #night-watch .nw-section-lead p{max-width:56ch;font-size:clamp(16px,1.3vw,19px);text-wrap:pretty}
 #night-watch h2{font-size:clamp(38px,4.1vw,64px);text-wrap:balance}
@@ -100,32 +101,39 @@ nav.in .row{gap:12px clamp(15px,1.8vw,32px)}
 .nw-info .nw-warn{border-left:3px solid var(--rust);padding-left:17px;color:var(--muted)}
 .nw-info .nw-warn strong{display:block;color:#fff}
 #night-watch .nw-links{margin-top:27px;display:flex;gap:14px 29px;flex-wrap:wrap;font-size:15px;color:var(--ice);font-weight:600}
-@media(max-width:1050px){.nw-cover .nw-photo{left:33%}.nw-cta{align-items:flex-start;flex-direction:column}.nw-cover .nw-intro{max-width:33ch}.nw-lead .nw-hook{max-width:19ch}}
-@media(max-width:760px){
-.nw-cover .nw-photo{position:relative;inset:auto;display:block;aspect-ratio:16/9}
-.nw-cover:before{background:linear-gradient(0deg,#080e13 0%,transparent 100%);top:32vw;bottom:auto;height:25vw}
-.nw-lead{padding:0 0 33px;margin-top:-5vw}
-.nw-cover h1{font-size:clamp(51px,12.1vw,84px);margin:13px 0 16px}
+@media(max-width:1160px){.nw-cta{align-items:flex-start;flex-direction:column}.nw-lead{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}}
+@media(max-width:960px){
+.nw-lead{grid-template-columns:minmax(0,1fr);gap:22px;padding-block:22px 32px}
+.nw-photo{grid-row:1}
+.nw-cover h1{font-size:clamp(44px,11.5vw,84px);margin:13px 0 16px}
 .nw-cover h1 span{display:inline}.nw-cover .nw-intro,.nw-lead .nw-hook{max-width:100%}
-.nw-cover .nw-location{right:0;top:calc(-51vw + 12px);bottom:auto;font-size:11px;padding:6px 10px}
 .nw-cta{flex-direction:row;align-items:center}
+}
+@media(max-width:760px){
 .nw-section-lead,.nw-info{grid-template-columns:1fr;gap:15px}.nw-gallery{grid-template-columns:1fr 1fr;gap:10px}.nw-gallery a:first-child{grid-column:1/-1}
 }
 @media(max-width:520px){.nw-gallery{grid-template-columns:1fr}.nw-cta{flex-direction:column;align-items:flex-start}.nw-cta .btn{font-size:13px}}
 </style></head>
 <body><nav class="in"><a href="#home" class="brand"><img src="logo.svg" alt=""><div>BROKEN EARTH<span>INDUSTRIES</span></div></a><div class="row"><a href="#night-watch">Night Watch</a><a href="#downpour">Downpour</a><a href="#the-broken">The Broken</a><a href="#mods">Mods</a><a href="source.html">Source &amp; downloads</a><a href="#armory">Armory</a><a href="#build">What I build</a><a class="ask" href="#request">Send an idea ↗</a></div></nav>
 <main id="home">
+<div id="night-watch">
 <div class="nw-cover">
-<div class="nw-photo"><img src="night-watch/version-1/Hangar.png" width="1920" height="1080" fetchpriority="high" alt="The Skyranger parked among stacks of cargo aboard the Avenger"></div>
 <div class="in nw-lead">
+<div class="nw-copy">
 <div class="tag">XCOM 2 / War of the Chosen</div>
 <h1>Night <span>Watch</span></h1>
 <p class="nw-hook">Defend the Avenger from the inside.</p>
 <p class="nw-intro">You spend the whole campaign getting your soldiers home. Then one night you hear gunfire in the barracks.</p>
-<div class="nw-cta"><a class="btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3868460370">Get Night Watch on Steam ↗</a><a class="browse" href="#night-watch">Inside the mission ↓</a><a class="browse" href="https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500">Browse all my Steam mods ↗</a></div>
-<a class="nw-location" href="night-watch/version-1/Hangar.png" aria-label="Open Hangar at full size">Hangar</a>
+<div class="nw-cta"><a class="btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3868460370">Get Night Watch on Steam ↗</a><a class="browse" href="#nw-mission">Inside the mission ↓</a><a class="browse" href="https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500">Browse all my Steam mods ↗</a></div>
+</div>
+<a class="nw-photo" href="night-watch/version-1/room-tour.jpg" aria-label="Enlarge the Avenger room tour">
+<picture>
+<source media="(max-width:520px)" srcset="night-watch/version-1/room-tour-mobile.jpg" width="1280" height="1600">
+<img src="night-watch/version-1/room-tour.jpg" width="1920" height="1080" fetchpriority="high" alt="The Avenger’s main deck with close-ups of the infirmary, atrium and garden. Two decks, 23 rooms.">
+</picture>
+</a>
 </div></div>
-<section id="night-watch" class="in" aria-labelledby="nw-name">
+<section id="nw-mission" class="in" aria-labelledby="nw-name">
 <div class="nw-section-lead"><div><div class="tag">The Inquisition / Version 1</div>
 <h2 id="nw-name">Who covers the ramp?</h2></div>
 <p>I missed base defense in <em>Enemy Within</em>. A lot of you told me you did, too. So we built a fight across two decks of the Avenger. Take a look at the last two shots. Same soldier, same spot, one action point apart.</p></div>
@@ -139,6 +147,7 @@ nav.in .row{gap:12px clamp(15px,1.8vw,32px)}
 </div>
 <div class="nw-links" id="nw-videos"><a href="https://www.reddit.com/r/Xcom/comments/1yze3qy/we_built_a_base_defense_mission_inside_the/">Join the conversation on Reddit ↗</a><a href="https://youtu.be/yB4ZjorLgw8">Watch the teaser on YouTube ↗</a><a href="#mods">Explore the mod gallery ↓</a></div>
 </section>
+</div>
 <section id="the-broken" class="in" aria-labelledby="broken-name">
 <div class="broken-film"><iframe title="The Broken — XCOM 2 War of the Chosen cinematic trailer" src="https://www.youtube-nocookie.com/embed/TKSUvqNtiw8" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
 <p><a href="https://www.youtube.com/watch?v=TKSUvqNtiw8">Watch on YouTube ↗</a> · 5:01 · AI-assisted cinematic</p>
