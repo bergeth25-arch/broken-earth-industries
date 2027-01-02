@@ -24,7 +24,7 @@ The last two pictures are one action point apart. He just got his kit back. Do y
 
 <a name="watch-night-watch"></a>
 
-[Get Night Watch on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3868460370) · [Inside the mission](https://bergeth25-arch.github.io/broken-earth-industries/#night-watch) · [Browse all my Steam mods](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Reddit](https://www.reddit.com/r/Xcom/comments/1yze3qy/we_built_a_base_defense_mission_inside_the/) · [Broken Earth Industries on YouTube](https://www.youtube.com/@BrokenEarthIndustries)
+[Get Night Watch on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3868460370) · [Inside the mission](https://bergeth25-arch.github.io/broken-earth-industries/#night-watch) · [Browse all my Steam mods](https://steamcommunity.com/profiles/76561198447434481/myworkshopfiles/?appid=268500) · [Reddit](https://www.reddit.com/r/Xcom/comments/1yze3qy/we_built_a_base_defense_mission_inside_the/) · [Watch the teaser on YouTube](https://youtu.be/yB4ZjorLgw8)
 
 <!-- mod-source-catalog -->
 ## Browse and download the mod code
